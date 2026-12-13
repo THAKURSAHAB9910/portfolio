@@ -1,28 +1,28 @@
 /**
- * Real-time client-side GitHub auto-sync + fallback snapshot hydration.
- * Immediately renders pre-synced data/portfolio-data.json, then checks GitHub REST API
- * so newly pushed repositories, topics, live demo URLs, and derived skills appear
- * automatically on the portfolio even before the scheduled Actions cron runs.
+ * Curated + Future-Automated GitHub Sync Engine.
+ * Preserves ONLY the curated flagship projects (1-2 best per domain) while
+ * automatically adding any NEW repository created in the future (or any repo
+ * tagged with topic `portfolio` or `featured`) + live-updating stars/skills.
  */
 
 const CACHE_TTL_MS = 15 * 60 * 1000;
 const IGNORED_REPOS = new Set(['portfolio', 'lpu_javadsa_stp25']);
+const BASELINE_CUTOFF_DATE = '2026-12-14';
 
 export function classifyRepo(repo) {
   const text = `${repo.name} ${repo.description || ''} ${(repo.topics || []).join(' ')}`.toLowerCase();
-  if (/(fortress|fincore|qa|sdet|playwright|testing)/.test(text)) return 'QA / SDET';
-  if (/(rag|agent|langgraph|llm|vapi|voice|vlm|medtwin|boardroom|verdict|fraud|predict|ml|ai|vision|conveyor|oracle|beltsense|aether|causal|fitflow|recommender|nearmiss|talent)/.test(text)) return 'AI / ML & GenAI';
-  if (/(pulse|analytics|ledger|gigledger|factorypulse|bidwatch|waterprint|supplyguard|supply-chain|ghg|mobility|rating|spark|forest-fire|data|etl)/.test(text)) return 'Data & BI';
-  return 'Software Dev';
+  if (/(fortress|fincore|qa|sdet|playwright|testing|ledger|gigledger)/.test(text)) return 'RELIABILITY';
+  if (/(rag|agent|langgraph|llm|vapi|voice|boardroom|verdict)/.test(text)) return 'AI & AGENTS';
+  if (/(pulse|analytics|factorypulse|bidwatch|waterprint|supplyguard|supply-chain|ghg|mobility|rating|spark|forest-fire|data|etl|vlm|medtwin|fraud|predict|ml|nearmiss|guardian)/.test(text)) return 'DATA & ML';
+  return 'CORE SYSTEMS';
 }
 
 export async function loadDynamicPortfolio(onLiveUpdate) {
   const resp = await fetch('./data/portfolio-data.json', { cache: 'no-store' });
   const baseData = await resp.json();
   const username = baseData.githubUsername;
-  const cacheKey = `gh_portfolio_cache_v2_${username}`;
+  const cacheKey = `gh_curated_sync_v5_${username}`;
 
-  // Background or cached GitHub REST sync
   syncWithGitHub(username, baseData, cacheKey, false).then((updated) => {
     if (updated && typeof onLiveUpdate === 'function') {
       onLiveUpdate(updated);
@@ -66,10 +66,9 @@ async function syncWithGitHub(username, baseData, cacheKey, bypassCache) {
       if (r.archived || r.name.toLowerCase() === username.toLowerCase() || IGNORED_REPOS.has(r.name.toLowerCase())) {
         continue;
       }
-      const existing = baseById.get(r.name);
-      const lang = r.language || existing?.language || 'Multi-Stack';
-      const topics = Array.isArray(r.topics) ? r.topics : [];
 
+      const lang = r.language || 'Multi-Stack';
+      const topics = Array.isArray(r.topics) ? r.topics : [];
       const seenRepoTags = new Set();
       for (const s of [...(lang !== 'Multi-Stack' ? [lang] : []), ...topics]) {
         const key = String(s).trim().toLowerCase();
@@ -78,6 +77,11 @@ async function syncWithGitHub(username, baseData, cacheKey, bypassCache) {
           autoSkills.set(key, (autoSkills.get(key) || 0) + 1);
         }
       }
+
+      const existing = baseById.get(r.name);
+      const createdDate = (r.created_at || '').slice(0, 10);
+      const hasOptInTopic = topics.some((t) => ['portfolio', 'featured', 'flagship'].includes(String(t).toLowerCase()));
+      const isFutureNewProject = createdDate >= BASELINE_CUTOFF_DATE;
 
       if (existing) {
         merged.push({
@@ -88,7 +92,7 @@ async function syncWithGitHub(username, baseData, cacheKey, bypassCache) {
           topics: topics.length ? topics : existing.topics,
           updatedAt: (r.updated_at || existing.updatedAt || '').slice(0, 10),
         });
-      } else {
+      } else if (hasOptInTopic || isFutureNewProject) {
         newDetectedCount += 1;
         const cat = classifyRepo(r);
         merged.push({
@@ -96,40 +100,47 @@ async function syncWithGitHub(username, baseData, cacheKey, bypassCache) {
           title: r.name.replace(/[-_]/g, ' ').toUpperCase(),
           repoName: r.name,
           category: cat,
-          featured: false,
-          metric: lang !== 'Multi-Stack' ? `${lang} · New GitHub Repo` : 'Live GitHub Sync',
-          accent: cat === 'Software Dev' ? 'lime' : cat === 'Data & BI' ? 'mint' : 'gold',
-          description: r.description || `${r.name} — newly synced repository from GitHub.`,
+          featured: true,
+          image: '',
+          metric: lang !== 'Multi-Stack' ? `${lang} · New System` : 'New Engineered System',
+          accent: cat === 'CORE SYSTEMS' ? 'lime' : cat === 'DATA & ML' ? 'mint' : 'gold',
+          description: r.description || `${r.name} — newly shipped engineering project.`,
           highlights: [r.description || `Auto-discovered live from github.com/${username}/${r.name}.`],
-          stack: [...(lang !== 'Multi-Stack' ? [lang] : []), ...topics.slice(0, 6).map((t) => t.toUpperCase())],
+          stack: [...(lang !== 'Multi-Stack' ? [lang] : []), ...topics.slice(0, 5).map((t) => t.toUpperCase())],
           language: lang,
           topics,
           stars: r.stargazers_count || 0,
           repoUrl: r.html_url,
           liveUrl: r.homepage || '',
           updatedAt: (r.updated_at || '').slice(0, 10),
-          createdAt: (r.created_at || '').slice(0, 10),
           isLiveSynced: true,
         });
       }
     }
 
-    const featured = merged.filter((p) => p.featured).sort((a, b) => (a._order ?? 999) - (b._order ?? 999));
-    const others = merged.filter((p) => !p.featured).sort((a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || ''));
+    const curated = merged.filter((p) => !p.isLiveSynced).sort((a, b) => (a._order ?? 999) - (b._order ?? 999));
+    const newlyBuilt = merged.filter((p) => p.isLiveSynced).sort((a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || ''));
+
+    for (const p of baseData.projects) {
+      if (!curated.some((c) => c.id === p.id)) curated.push(p);
+    }
+
+    const finalProjects = [...newlyBuilt, ...curated];
 
     return {
       ...baseData,
-      projects: [...featured, ...others],
+      projects: finalProjects,
       autoDetectedSkills: Array.from(autoSkills.entries()).sort((a, b) => b[1] - a[1]),
       liveSyncMeta: {
         syncedAt: new Date().toISOString(),
         newReposDetected: newDetectedCount,
-        liveRepoCount: merged.length,
+        curatedCount: finalProjects.length,
+        totalPublicRepos: liveRepos.filter((r) => !r.archived).length,
       },
       stats: {
         ...baseData.stats,
-        publicRepos: merged.length,
-        liveApps: merged.filter((p) => Boolean(p.liveUrl)).length,
+        curatedCount: finalProjects.length,
+        liveApps: finalProjects.filter((p) => Boolean(p.liveUrl)).length,
       },
     };
   } catch {

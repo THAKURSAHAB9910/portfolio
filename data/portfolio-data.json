@@ -1,44 +1,29 @@
 {
   "githubUsername": "THAKURSAHAB9910",
-  "generatedAt": "2026-12-12T19:45:56Z",
+  "generatedAt": "2026-12-12T21:16:37Z",
   "profile": {
     "firstName": "VISHESH",
     "lastName": "TOMAR",
-    "monogram": "VT",
+    "photo": "assets/vishesh_photo.jpg",
+    "cvFile": "assets/Vishesh_Tomar_General_Resume.pdf",
     "brand": "VISHESH\u00ae",
-    "metaLeft": "THAKURSAHAB9910.DEV \u2014 FULLSTACK \u00b7 AI/ML \u00b7 SDET",
-    "metaRight": "NEW DELHI, IN \u00b7 IST \u00b7 B.TECH CSE '27",
-    "badgeText": "DEV",
-    "photoPill": "// THE ENGINEER YOU CAN TRUST WITH PROD",
-    "tagline": "Performance-oriented CS Undergraduate (Class of 2027) building C++20/Java distributed systems, LangGraph & RAG agents, 500K+ star schemas, and 65/65 Playwright RLS test suites.",
+    "metaLeft": "THAKURSAHAB9910.DEV \u2014 ARCHITECT \u00b7 BUILD \u00b7 SHIP",
+    "metaRight": "\u201cSIMPLICITY IS PREREQUISITE FOR RELIABILITY.\u201d",
+    "quote": "\u201cFirst, solve the problem. Then, write the code \u2014 and prove it under load.\u201d",
+    "tagline": "Computer Science Undergraduate (Class of 2027) obsessed with deterministic systems, clean abstractions, and software that holds up in production.",
     "email": "visheshrajput9310@gmail.com",
     "phone": "+91 9310241331",
-    "location": "Najafgarh, New Delhi, India",
+    "location": "New Delhi, India",
     "githubUrl": "https://github.com/THAKURSAHAB9910",
     "linkedinUrl": "https://www.linkedin.com/in/vishesh-tomar09",
-    "leetcodeUrl": "https://leetcode.com",
     "openSourceUrl": "https://github.com/Priyanshu-byte-coder/devtrack",
+    "hometown": "New Delhi, India",
     "education": [
       {
         "institution": "Lovely Professional University",
-        "location": "Phagwara, Punjab",
-        "degree": "B.Tech \u2014 Computer Science & Engineering",
-        "score": "CGPA: 7.20 / 10.0",
-        "period": "Aug 2023 \u2013 2027"
-      },
-      {
-        "institution": "G.B.S.S School",
-        "location": "Najafgarh, New Delhi",
-        "degree": "Intermediate (12th)",
-        "score": "72%",
-        "period": "Apr 2022 \u2013 Mar 2023"
-      },
-      {
-        "institution": "Evergreen Sr. Sec. Public School",
-        "location": "Najafgarh, New Delhi",
-        "degree": "Matriculation (10th)",
-        "score": "68%",
-        "period": "Apr 2020 \u2013 Mar 2021"
+        "degree": "B.Tech in Computer Science & Engineering (2023 \u2013 2027)",
+        "cgpa": "7.20",
+        "hometown": "New Delhi, India"
       }
     ]
   },
@@ -48,13 +33,14 @@
     "eventsProcessed": "500K+",
     "ciTests": "65/65",
     "publicRepos": 20,
-    "liveApps": 10
+    "liveApps": 7,
+    "curatedCount": 8
   },
   "skillBands": [
     {
       "index": "01",
-      "title": "SYSTEMS & FULL-STACK",
-      "summary": "Low-latency C++20 WAL engines, Core Java 21 microservices, FastAPI backends & Next.js 14/React UIs.",
+      "title": "CORE & DISTRIBUTED",
+      "summary": "Low-latency C++20 WAL engines, Core Java 21 services, async FastAPI backends & reactive interfaces.",
       "pills": [
         "C++20",
         "JAVA 21",
@@ -72,8 +58,8 @@
     },
     {
       "index": "02",
-      "title": "AI / ML & AGENTIC AI",
-      "summary": "Multi-agent LangGraph committees, pgvector/ChromaDB RAG pipelines, PyTorch VLMs & SHAP explainability.",
+      "title": "INTELLIGENT ENGINES",
+      "summary": "Multi-node LangGraph reasoning graphs, pgvector/ChromaDB retrieval, PyTorch VLMs & SHAP attribution.",
       "pills": [
         "PYTORCH",
         "HUGGING FACE",
@@ -89,8 +75,8 @@
     },
     {
       "index": "03",
-      "title": "DATA & ANALYTICS BI",
-      "summary": "Dimensional star schemas, Medallion Lakehouses, PySpark MLlib & executive telemetry dashboards.",
+      "title": "DATA ARCHITECTURE",
+      "summary": "Partitioned PostgreSQL star schemas, Medallion pipelines, PySpark MLlib & real-time telemetry.",
       "pills": [
         "POSTGRESQL 16",
         "ADVANCED SQL",
@@ -99,14 +85,13 @@
         "POWER BI (DAX)",
         "APACHE SUPERSET",
         "ETL QUARANTINE",
-        "PANDAS / NUMPY",
-        "ADVANCED EXCEL"
+        "PANDAS / NUMPY"
       ]
     },
     {
       "index": "04",
-      "title": "QA, SDET & DEVOPS",
-      "summary": "Zero-leakage PostgreSQL RLS verification, POM browser suites, API fuzzing & containerized CI/CD.",
+      "title": "RELIABILITY & CI/CD",
+      "summary": "Zero-leakage PostgreSQL RLS verification, Playwright suites, containerization & Prometheus metrics.",
       "pills": [
         "PLAYWRIGHT",
         "VITEST",
@@ -123,105 +108,89 @@
   ],
   "credentials": [
     {
-      "title": "Deloitte \u2014 Data Analytics Job Simulation",
+      "title": "Deloitte \u2014 Technology & Analytics Simulation",
       "issuer": "Forage",
       "date": "Dec 2026",
       "type": "Simulation",
-      "detail": "Forensic technology & operational anomaly audits using SQL, Python, Power BI & Excel."
+      "url": "https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_6a1dba3c6fdb6fe76b0a77ae_1796152916586_completion_certificate.pdf",
+      "detail": "Forensic anomaly audits and structured telemetry analysis using SQL, Python, Power BI & Excel."
     },
     {
       "title": "JPMorgan Chase & Co. \u2014 Software Engineering Simulation",
       "issuer": "Forage",
       "date": "Jun 2026",
       "type": "Simulation",
-      "detail": "Kafka integration, H2 relational persistence & Spring REST API controllers."
+      "url": "https://www.theforage.com/completion-certificates/Sj7temL583QAYpHXD/E6McHJDKsQYh79moz_Sj7temL583QAYpHXD_6a1dba3c6fdb6fe76b0a77ae_1780884943660_completion_certificate.pdf",
+      "detail": "Apache Kafka event streaming, H2 relational persistence & Spring REST API controllers."
     },
     {
       "title": "Summer Training \u2014 Data Structures & Algorithms",
       "issuer": "CipherSchools",
       "date": "Jun\u2013Jul 2025",
       "type": "Training",
-      "detail": "Solved 300+ DSA problems on LeetCode focusing on optimal time/space complexity & concurrency."
+      "url": "https://www.cipherschools.com/certificate/preview?id=6883accbca64e035786b1eeb",
+      "detail": "Solved 300+ algorithmic problems on LeetCode focusing on optimal time/space complexity & concurrency."
     },
     {
       "title": "Computational Theory: Language Principle & Finite Automata",
-      "issuer": "Certificate",
+      "issuer": "Infosys Springboard",
       "date": "Dec 2025",
       "type": "Certificate",
+      "url": "https://infyspringboard.onwingspan.com/public-assets/infosysheadstart/cert/lex_auth_0135015511562403847605/1-89615878-43b3-4cf0-b4c8-847de56a8104.pdf",
       "detail": "Formal automata, grammars, Turing computability & language theory."
     },
     {
       "title": "Build Generative AI Apps & Solutions",
-      "issuer": "Certificate",
+      "issuer": "Udemy",
       "date": "Sep 2025",
       "type": "Certificate",
-      "detail": "Rapid LLM application prototyping and prompt workflow engineering."
+      "url": "https://udemy-certificate.s3.amazonaws.com/image/UC-4c3f7f1e-132a-4ec2-9e79-86d2813a0470.jpg",
+      "detail": "Rapid LLM application prototyping and workflow orchestration."
     },
     {
       "title": "ChatGPT, Generative AI and LLM",
-      "issuer": "Certificate",
+      "issuer": "Udemy",
       "date": "Sep 2025",
       "type": "Certificate",
-      "detail": "Transformer architectures, prompt design, and LLM evaluation workflows."
+      "url": "https://udemy-certificate.s3.amazonaws.com/image/UC-8a608a04-a95f-4400-b3d1-967a3e804651.jpg",
+      "detail": "Transformer architectures, prompt engineering, and evaluation workflows."
     }
   ],
   "achievements": [
     {
       "badge": "TOP 3",
-      "title": "MEETMUX Hackathon Achievement",
+      "title": "MEETMUX Hackathon Winner",
       "date": "Sep 2026",
-      "detail": "Secured Top 3 finish through rapid team architecture, problem-solving, and live prototype delivery."
+      "url": "https://www.linkedin.com/in/vishesh-tomar09",
+      "detail": "Secured Top 3 finish through rapid system design, algorithmic problem-solving, and live prototype delivery."
     },
     {
       "badge": "VP",
       "title": "BOSCH Club \u2014 Vice President",
       "date": "Aug 2025 \u2013 Present",
-      "detail": "Led technical club initiatives, coordinated engineering events, and mentored student participation."
+      "url": "https://www.linkedin.com/in/vishesh-tomar09",
+      "detail": "Led technical club initiatives, coordinated engineering events, and mentored student builders."
     },
     {
       "badge": "300+",
-      "title": "LeetCode & Algorithmic Problem Solving",
+      "title": "LeetCode Algorithmic Mastery",
       "date": "Ongoing",
-      "detail": "300+ DSA problems solved across arrays, graphs, dynamic programming & systems concurrency."
+      "url": "https://github.com/THAKURSAHAB9910",
+      "detail": "300+ DSA problems solved across graphs, dynamic programming, trees & systems concurrency."
     },
     {
       "badge": "OSS",
       "title": "Open Source Contributor \u2014 DevTrack",
       "date": "2026",
-      "detail": "Active contributor to Priyanshu-byte-coder/devtrack developer telemetry dashboard."
+      "url": "https://github.com/Priyanshu-byte-coder/devtrack",
+      "detail": "Active contributor to Priyanshu-byte-coder/devtrack developer productivity platform."
     },
     {
       "badge": "NGO",
       "title": "True Dream NGO \u2014 Volunteer",
       "date": "Sep 2024",
-      "detail": "Mentored school students using technical foundations gained during B.Tech CSE."
-    }
-  ],
-  "resumes": [
-    {
-      "role": "Software Developer",
-      "file": "assets/resumes/Vishesh_Tomar_Software_Developer_MNC_Resume.pdf",
-      "filename": "Vishesh_Tomar_Software_Developer_MNC_Resume.pdf"
-    },
-    {
-      "role": "AI / ML Engineer",
-      "file": "assets/resumes/Vishesh_Tomar_AI_ML_Engineer_MNC_Resume.pdf",
-      "filename": "Vishesh_Tomar_AI_ML_Engineer_MNC_Resume.pdf"
-    },
-    {
-      "role": "Data Analyst",
-      "file": "assets/resumes/Vishesh_Tomar_Data_Analyst_MNC_Resume.pdf",
-      "filename": "Vishesh_Tomar_Data_Analyst_MNC_Resume.pdf"
-    },
-    {
-      "role": "AI Full-Stack",
-      "file": "assets/resumes/Vishesh_Tomar_AI_FullStack_Developer_MNC_Resume.pdf",
-      "filename": "Vishesh_Tomar_AI_FullStack_Developer_MNC_Resume.pdf"
-    },
-    {
-      "role": "QA / SDET",
-      "file": "assets/resumes/Vishesh_Tomar_QA_Testing_SDET_MNC_Resume.pdf",
-      "filename": "Vishesh_Tomar_QA_Testing_SDET_MNC_Resume.pdf"
+      "url": "https://www.linkedin.com/in/vishesh-tomar09",
+      "detail": "Mentored school students in foundational computing and analytical problem solving."
     }
   ],
   "autoDetectedSkills": [
@@ -396,52 +365,15 @@
   ],
   "projects": [
     {
-      "id": "fortress-qa-platform",
-      "title": "FORTRESS QA",
-      "repoName": "fortress-qa-platform",
-      "category": "QA / SDET",
-      "featured": true,
-      "metric": "65/65 CI Tests \u00b7 PostgreSQL RLS",
-      "accent": "lime",
-      "description": "FORTRESS QA \u2014 Multi-Tenant Security & Reliability Testing Platform by Vishesh",
-      "highlights": [
-        "Automated Playwright & Vitest Page Object Model (POM) verification suite achieving 65/65 passing checks in GitHub Actions CI.",
-        "Validates PostgreSQL 16 Row-Level Security (RLS) tenant isolation policies and blocks CWE-639 IDOR, privilege escalation, and prompt injection.",
-        "Fastify + TypeScript backend and Next.js security console deployed live with multi-tenant RBAC testing."
-      ],
-      "stack": [
-        "TypeScript",
-        "Playwright",
-        "Vitest",
-        "Fastify",
-        "Next.js",
-        "PostgreSQL RLS",
-        "Docker"
-      ],
-      "language": "TypeScript",
-      "topics": [
-        "multi-tenancy",
-        "playwright",
-        "postgresql-rls",
-        "sdet",
-        "security-testing",
-        "typescript"
-      ],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/fortress-qa-platform",
-      "liveUrl": "https://fortress-qa-platform.vercel.app",
-      "updatedAt": "2026-11-27",
-      "createdAt": "2026-11-27",
-      "isLiveSynced": false
-    },
-    {
       "id": "RelayForge",
       "title": "RELAYFORGE",
       "repoName": "RelayForge",
-      "category": "Software Dev",
+      "category": "CORE SYSTEMS",
       "featured": true,
+      "curated": true,
+      "image": "assets/projects/RelayForge.png",
       "metric": "45,000+ msg/sec \u00b7 C++20 WAL",
-      "accent": "mint",
+      "accent": "lime",
       "description": "Fault-tolerant C++20 WAL event processing engine with Java 21 Spring Boot API, priority queues & Prometheus",
       "highlights": [
         "Low-latency publish-subscribe event queue engine in C++20 with append-only binary WAL and fsync durability.",
@@ -454,8 +386,7 @@
         "Spring Boot 3",
         "SQLite WAL",
         "epoll",
-        "Prometheus",
-        "CMake"
+        "Prometheus"
       ],
       "language": "C++",
       "topics": [
@@ -470,95 +401,23 @@
       "repoUrl": "https://github.com/THAKURSAHAB9910/RelayForge",
       "liveUrl": "https://thakursahab9910.github.io/RelayForge/",
       "updatedAt": "2026-12-11",
-      "createdAt": "2026-11-23",
-      "isLiveSynced": false
-    },
-    {
-      "id": "voxlead-ai",
-      "title": "VOXLEAD AI",
-      "repoName": "voxlead-ai",
-      "category": "AI / ML & GenAI",
-      "featured": true,
-      "metric": "<800ms Voice Latency \u00b7 ChromaDB RAG",
-      "accent": "gold",
-      "description": "Voice-first multi-tenant CRM & AI caller using FastAPI, ChromaDB RAG, Vapi.ai webhooks, Redis & React/TypeScript",
-      "highlights": [
-        "Voice-first multi-tenant CRM & AI caller integrating Vapi.ai telephony webhooks with FastAPI and Redis.",
-        "Asynchronous transcript ingestion, intent extraction, lead scoring, and prompt-injection defense.",
-        "ChromaDB vector retrieval + PostgreSQL multi-tenant storage with React/TypeScript live console."
-      ],
-      "stack": [
-        "Python",
-        "FastAPI",
-        "Vapi.ai",
-        "ChromaDB",
-        "RAG",
-        "React",
-        "TypeScript",
-        "Redis"
-      ],
-      "language": "Python",
-      "topics": [
-        "chromadb",
-        "fastapi",
-        "rag",
-        "react",
-        "typescript",
-        "vapi",
-        "voice-ai"
-      ],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/voxlead-ai",
-      "liveUrl": "https://voxlead-ai-eta.vercel.app",
-      "updatedAt": "2026-12-11",
-      "createdAt": "2026-11-30",
-      "isLiveSynced": false
-    },
-    {
-      "id": "FactoryPulse",
-      "title": "FACTORYPULSE",
-      "repoName": "FactoryPulse",
-      "category": "Data & BI",
-      "featured": true,
-      "metric": "500,000+ Events \u00b7 Star Schema",
-      "accent": "cream",
-      "description": "FactoryPulse \u2014 Manufacturing OEE and Downtime Intelligence Platform (SQL, Python, Apache Superset, FastAPI, React, Docker)",
-      "highlights": [
-        "Automated Python ETL ingesting 500,000+ industrial IoT telemetry & downtime events into partitioned PostgreSQL star schemas.",
-        "Tracks Availability, Performance, Quality (OEE), MTBF & MTTR with strict data-quality quarantine.",
-        "Interactive executive analytics UI deployed live on Vercel + Apache Superset / Power BI schemas."
-      ],
-      "stack": [
-        "Python",
-        "PostgreSQL 16",
-        "FastAPI",
-        "React",
-        "Star Schema",
-        "Apache Superset",
-        "Docker"
-      ],
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/FactoryPulse",
-      "liveUrl": "https://factorypulse.vercel.app",
-      "updatedAt": "2026-09-17",
-      "createdAt": "2026-09-17",
       "isLiveSynced": false
     },
     {
       "id": "TrafficGuard",
       "title": "TRAFFICGUARD",
       "repoName": "TrafficGuard",
-      "category": "Software Dev",
+      "category": "CORE SYSTEMS",
       "featured": true,
+      "curated": true,
+      "image": "assets/projects/TrafficGuard.png",
       "metric": "Distributed Token-Bucket Gateway",
-      "accent": "lime",
+      "accent": "mint",
       "description": "Intelligent adaptive API gateway with distributed token-bucket rate limiting, circuit breakers & Prometheus telemetry",
       "highlights": [
         "Adaptive reverse-proxy API gateway enforcing distributed Redis token-bucket rate limiting and circuit breakers.",
         "Weighted Round Robin & Least Connections load balancing preventing cascading upstream failures.",
-        "Real-time Prometheus latency/error-budget telemetry and interactive traffic control dashboard."
+        "Real-time Prometheus latency/error-budget telemetry and live traffic control console."
       ],
       "stack": [
         "Python",
@@ -581,373 +440,63 @@
       "repoUrl": "https://github.com/THAKURSAHAB9910/TrafficGuard",
       "liveUrl": "https://trafficguard-vishesh9910.vercel.app",
       "updatedAt": "2026-12-11",
-      "createdAt": "2026-11-23",
       "isLiveSynced": false
     },
     {
-      "id": "meridian-spark-recommender",
-      "title": "MERIDIAN SPARK",
-      "repoName": "meridian-spark-recommender",
-      "category": "Data & BI",
+      "id": "voxlead-ai",
+      "title": "VOXLEAD AI",
+      "repoName": "voxlead-ai",
+      "category": "AI & AGENTS",
       "featured": true,
-      "metric": "PySpark GraphX + MLlib Engine",
-      "accent": "mint",
-      "description": "Distributed e-commerce analytics & hybrid recommendation engine with Apache Spark, GraphX, Spark MLlib, PowerPoint deck, and Next.js studio",
-      "highlights": [
-        "Distributed e-commerce analytics and hybrid collaborative-filtering recommendation platform built on Apache Spark.",
-        "Combines GraphX behavioral graph signals and Spark MLlib ALS factorization with interactive Next.js studio.",
-        "Deployed live with quantitative evaluation metrics and executive analytics reporting."
-      ],
-      "stack": [
-        "Apache Spark",
-        "PySpark",
-        "GraphX",
-        "MLlib",
-        "Next.js",
-        "Python"
-      ],
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/meridian-spark-recommender",
-      "liveUrl": "https://meridian-spark-recommender.vercel.app",
-      "updatedAt": "2026-12-04",
-      "createdAt": "2026-12-04",
-      "isLiveSynced": false
-    },
-    {
-      "id": "GIGLEDGER",
-      "title": "GIGLEDGER",
-      "repoName": "GIGLEDGER",
-      "category": "Data & BI",
-      "featured": true,
-      "metric": "250,000+ Entries \u00b7 41/41 Pytest",
+      "curated": true,
+      "image": "assets/projects/voxlead-ai.png",
+      "metric": "<800ms Voice \u00b7 ChromaDB RAG",
       "accent": "gold",
-      "description": "Double-entry financial ledger & payout reconciliation engine processing 250K+ transactions in Python, PostgreSQL & Superset",
+      "description": "Voice-first multi-tenant CRM & AI caller using FastAPI, ChromaDB RAG, Vapi.ai webhooks, Redis & React/TypeScript",
       "highlights": [
-        "ACID-compliant double-entry financial ledger enforcing zero-variance debit/credit balance across 250K+ transactions.",
-        "Automated payout reconciliation engine detecting split-settlement discrepancies and maintaining immutable audit trails.",
-        "41/41 automated pytest checks with Apache Superset financial reconciliation dashboards."
+        "Voice-first multi-tenant conversational platform integrating Vapi.ai telephony webhooks with FastAPI and Redis.",
+        "Asynchronous transcript ingestion, intent extraction, lead qualification scoring, and prompt-injection defense.",
+        "ChromaDB vector retrieval + PostgreSQL multi-tenant storage with React/TypeScript live console."
       ],
       "stack": [
         "Python",
-        "PostgreSQL 16",
         "FastAPI",
-        "Apache Superset",
-        "Pytest",
-        "Docker"
-      ],
-      "language": "Python",
-      "topics": [
-        "analytics",
-        "double-entry-ledger",
-        "fintech",
-        "postgresql",
-        "pytest",
-        "python"
-      ],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/GIGLEDGER",
-      "liveUrl": "https://thakursahab9910.github.io/GIGLEDGER/",
-      "updatedAt": "2026-12-11",
-      "createdAt": "2026-11-23",
-      "isLiveSynced": false
-    },
-    {
-      "id": "NEARMISS",
-      "title": "NEARMISS",
-      "repoName": "NEARMISS",
-      "category": "AI / ML & GenAI",
-      "featured": true,
-      "metric": "93% Accuracy \u00b7 SHAP XAI",
-      "accent": "cream",
-      "description": "Predictive industrial safety precursor warning, anomaly detection & SHAP root-cause attribution platform",
-      "highlights": [
-        "Predictive industrial safety precursor warning engine using Random Forest, Isolation Forest, and SMOTE balancing.",
-        "SHAP TreeExplainer root-cause attribution exposing top operational hazard drivers before incidents occur.",
-        "Deployed interactive telemetry risk dashboard on GitHub Pages."
-      ],
-      "stack": [
-        "Python",
-        "Scikit-learn",
-        "SHAP",
-        "SMOTE",
-        "Isolation Forest",
-        "Pandas"
-      ],
-      "language": "Python",
-      "topics": [
-        "anomaly-detection",
-        "machine-learning",
-        "python",
-        "scikit-learn",
-        "shap"
-      ],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/NEARMISS",
-      "liveUrl": "https://thakursahab9910.github.io/NEARMISS/",
-      "updatedAt": "2026-12-11",
-      "createdAt": "2026-11-23",
-      "isLiveSynced": false
-    },
-    {
-      "id": "medtwin-ai",
-      "title": "MEDTWIN AI",
-      "repoName": "medtwin-ai",
-      "category": "AI / ML & GenAI",
-      "featured": false,
-      "metric": "Clinical VLM + Conformal Calibration",
-      "accent": "mint",
-      "description": "Uncertainty-calibrated multimodal clinical foundation model & AI agent pipeline in PyTorch and Python",
-      "highlights": [
-        "Uncertainty-calibrated multimodal clinical intelligence system combining PyTorch vision models, RAG, and FastAPI.",
-        "Built-in hallucination guardrails, MLflow tracking, and reproducible clinical evaluation pipelines."
-      ],
-      "stack": [
-        "PyTorch",
-        "Hugging Face",
+        "Vapi.ai",
+        "ChromaDB",
         "RAG",
-        "FastAPI",
-        "MLflow",
-        "Docker"
-      ],
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/medtwin-ai",
-      "liveUrl": "",
-      "updatedAt": "2026-12-12",
-      "createdAt": "2026-07-26",
-      "isLiveSynced": false
-    },
-    {
-      "id": "TalentPrism-AI",
-      "title": "TALENTPRISM AI",
-      "repoName": "TalentPrism-AI",
-      "category": "AI / ML & GenAI",
-      "featured": false,
-      "metric": "pgvector Semantic RAG Matching",
-      "accent": "gold",
-      "description": "Semantic candidate evaluation & evidence-calibrated skill intelligence platform with RAG, pgvector & Next.js",
-      "highlights": [
-        "Evidence-calibrated semantic candidate evaluation engine with Sentence-Transformers, pgvector, and Next.js 14.",
-        "Automated resume parsing, neutral baseline calibration, and citation-backed skill explanations."
-      ],
-      "stack": [
-        "Python",
-        "FastAPI",
-        "Next.js 14",
-        "TypeScript",
-        "pgvector",
-        "PostgreSQL 16"
-      ],
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/TalentPrism-AI",
-      "liveUrl": "",
-      "updatedAt": "2026-12-12",
-      "createdAt": "2026-09-24",
-      "isLiveSynced": false
-    },
-    {
-      "id": "FitFlow-AI",
-      "title": "FITFLOW AI",
-      "repoName": "FitFlow-AI",
-      "category": "AI / ML & GenAI",
-      "featured": false,
-      "metric": "TypeScript",
-      "accent": "gold",
-      "description": "Adaptive computer-vision posture correction and fitness coaching platform using MediaPipe, Next.js & TypeScript",
-      "highlights": [
-        "Adaptive computer-vision posture correction and fitness coaching platform using MediaPipe, Next.js & TypeScript"
-      ],
-      "stack": [
+        "React",
         "TypeScript"
-      ],
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/FitFlow-AI",
-      "liveUrl": "",
-      "updatedAt": "2026-12-12",
-      "createdAt": "2026-05-13",
-      "isLiveSynced": false
-    },
-    {
-      "id": "talentprism-mobile",
-      "title": "TALENTPRISM MOBILE",
-      "repoName": "talentprism-mobile",
-      "category": "AI / ML & GenAI",
-      "featured": false,
-      "metric": "TypeScript",
-      "accent": "gold",
-      "description": "TalentPrism AI \u2014 Evidence-Calibrated Candidate Intelligence Mobile Application (React Native Expo)",
-      "highlights": [
-        "TalentPrism AI \u2014 Evidence-Calibrated Candidate Intelligence Mobile Application (React Native Expo)"
-      ],
-      "stack": [
-        "TypeScript"
-      ],
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/talentprism-mobile",
-      "liveUrl": "https://thakursahab9910.github.io/talentprism-mobile/",
-      "updatedAt": "2026-12-12",
-      "createdAt": "2026-11-14",
-      "isLiveSynced": false
-    },
-    {
-      "id": "supply-chain-risk-intelligence",
-      "title": "SUPPLY CHAIN RISK INTELLIGENCE",
-      "repoName": "supply-chain-risk-intelligence",
-      "category": "AI / ML & GenAI",
-      "featured": false,
-      "metric": "Python",
-      "accent": "gold",
-      "description": "Designed a Medallion Data Lakehouse architecture using Python, SQL, and PostgreSQL to integrate batch orders, shipments, and warehouse datasets into conformed analytical Star Schema tables. Engineered real-time telemetry pipelines using Apache Kafka and PySpark Structured Streaming to correlate GPS routes with weather alerts",
-      "highlights": [
-        "Designed a Medallion Data Lakehouse architecture using Python, SQL, and PostgreSQL to integrate batch orders, shipments, and warehouse datasets into conformed analytical Star Schema tables. Engineered real-time telemetry pipelines using Apache Kafka and PySpark Structured Streaming to correlate GPS routes with weather alerts"
-      ],
-      "stack": [
-        "Python"
-      ],
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/supply-chain-risk-intelligence",
-      "liveUrl": "",
-      "updatedAt": "2026-12-12",
-      "createdAt": "2026-07-19",
-      "isLiveSynced": false
-    },
-    {
-      "id": "movesync-rating-intelligence",
-      "title": "MOVESYNC INTELLIGENCE",
-      "repoName": "movesync-rating-intelligence",
-      "category": "Data & BI",
-      "featured": false,
-      "metric": "0.876 Micro-F1 \u00b7 3.3K+ Reviews",
-      "accent": "cream",
-      "description": "MoveInSync Rating Intelligence \u2014 Evidence-First Google Play Investigation System, Prioritization Engine, Monthly Workflow & Case Study PDF",
-      "highlights": [
-        "Evidence-first Google Play investigation engine classifying 3,300+ commute reviews at 0.876 Micro-F1 across 9 domains.",
-        "Automated defect prioritization, monthly trend workflow, and PDF intelligence reporting."
-      ],
-      "stack": [
-        "Python",
-        "NLP",
-        "Scikit-learn",
-        "Pandas",
-        "Analytics"
-      ],
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/movesync-rating-intelligence",
-      "liveUrl": "",
-      "updatedAt": "2026-12-12",
-      "createdAt": "2026-10-13",
-      "isLiveSynced": false
-    },
-    {
-      "id": "oracle-guardex-task2",
-      "title": "ORACLE GUARDEX TASK2",
-      "repoName": "oracle-guardex-task2",
-      "category": "AI / ML & GenAI",
-      "featured": false,
-      "metric": "Python",
-      "accent": "gold",
-      "description": "ORACLE: Open-world Recognition through Adaptive Classical Learning and Evidence (Guardex Task 2)",
-      "highlights": [
-        "ORACLE: Open-world Recognition through Adaptive Classical Learning and Evidence (Guardex Task 2)"
-      ],
-      "stack": [
-        "Python"
-      ],
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/oracle-guardex-task2",
-      "liveUrl": "",
-      "updatedAt": "2026-12-12",
-      "createdAt": "2026-12-12",
-      "isLiveSynced": false
-    },
-    {
-      "id": "ConveyorIQ-ORION",
-      "title": "CONVEYORIQ ORION",
-      "repoName": "ConveyorIQ-ORION",
-      "category": "AI / ML & GenAI",
-      "featured": false,
-      "metric": "Python",
-      "accent": "gold",
-      "description": "ConveyorIQ ORION \u2014 Industrial Visual Metrology & Conveyor Monitoring",
-      "highlights": [
-        "ConveyorIQ ORION \u2014 Industrial Visual Metrology & Conveyor Monitoring"
-      ],
-      "stack": [
-        "Python"
-      ],
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/ConveyorIQ-ORION",
-      "liveUrl": "",
-      "updatedAt": "2026-12-11",
-      "createdAt": "2026-12-11",
-      "isLiveSynced": false
-    },
-    {
-      "id": "Supply-Chain-Greenhouse-Gas-GHG-Emission-",
-      "title": "SUPPLY CHAIN GREENHOUSE GAS GHG EMISSION ",
-      "repoName": "Supply-Chain-Greenhouse-Gas-GHG-Emission-",
-      "category": "AI / ML & GenAI",
-      "featured": false,
-      "metric": "Python",
-      "accent": "gold",
-      "description": "Supply-chain Scope GHG emission intensity prediction, sector classification & K-Means clustering on US NAICS data",
-      "highlights": [
-        "Supply-chain Scope GHG emission intensity prediction, sector classification & K-Means clustering on US NAICS data"
-      ],
-      "stack": [
-        "Python",
-        "CLUSTERING",
-        "DATA-SCIENCE",
-        "ESG",
-        "PYTHON",
-        "REGRESSION",
-        "SCIKIT-LEARN"
       ],
       "language": "Python",
       "topics": [
-        "clustering",
-        "data-science",
-        "esg",
-        "python",
-        "regression",
-        "scikit-learn"
+        "chromadb",
+        "fastapi",
+        "rag",
+        "react",
+        "typescript",
+        "vapi",
+        "voice-ai"
       ],
       "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/Supply-Chain-Greenhouse-Gas-GHG-Emission-",
-      "liveUrl": "",
+      "repoUrl": "https://github.com/THAKURSAHAB9910/voxlead-ai",
+      "liveUrl": "https://voxlead-ai-eta.vercel.app",
       "updatedAt": "2026-12-11",
-      "createdAt": "2026-05-03",
       "isLiveSynced": false
     },
     {
       "id": "Boardroom.ai",
       "title": "BOARDROOM.AI",
       "repoName": "Boardroom.ai",
-      "category": "AI / ML & GenAI",
-      "featured": false,
-      "metric": "6-Agent LangGraph Debate",
-      "accent": "lime",
+      "category": "AI & AGENTS",
+      "featured": true,
+      "curated": true,
+      "image": "assets/projects/Boardroom.ai.png",
+      "metric": "6-Agent LangGraph Consensus",
+      "accent": "cream",
       "description": "Autonomous multi-agent committee in Next.js, TypeScript & LangGraph.js coordinating 6 parallel analyst nodes via SSE",
       "highlights": [
-        "Autonomous multi-agent committee built in Next.js, TypeScript, and LangGraph.js coordinating 6 parallel analyst nodes.",
-        "Real-time SSE streaming executive deliberation with consensus gates and structured board resolutions."
+        "Autonomous multi-agent committee in Next.js, TypeScript, and LangGraph.js orchestrating 6 parallel specialist agents.",
+        "Iterative peer-critique loops, real-time SSE streaming deliberation, and structured JSON board resolutions."
       ],
       "stack": [
         "LangGraph.js",
@@ -970,54 +519,169 @@
       "repoUrl": "https://github.com/THAKURSAHAB9910/Boardroom.ai",
       "liveUrl": "",
       "updatedAt": "2026-12-11",
-      "createdAt": "2026-07-02",
       "isLiveSynced": false
     },
     {
-      "id": "devtrack",
-      "title": "DEVTRACK",
-      "repoName": "devtrack",
-      "category": "Software Dev",
-      "featured": false,
-      "metric": "Active Repository",
+      "id": "FactoryPulse",
+      "title": "FACTORYPULSE",
+      "repoName": "FactoryPulse",
+      "category": "DATA & ML",
+      "featured": true,
+      "curated": true,
+      "image": "assets/projects/FactoryPulse.png",
+      "metric": "500,000+ Events \u00b7 Star Schema",
       "accent": "lime",
-      "description": "Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks & goals.",
+      "description": "FactoryPulse \u2014 Manufacturing OEE and Downtime Intelligence Platform (SQL, Python, Apache Superset, FastAPI, React, Docker)",
       "highlights": [
-        "Open-source developer productivity dashboard - GitHub stats, PR metrics, streaks & goals."
-      ],
-      "stack": [],
-      "language": "Multi-Stack",
-      "topics": [],
-      "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/devtrack",
-      "liveUrl": "https://devtrack.live",
-      "updatedAt": "2026-12-05",
-      "createdAt": "2026-12-05",
-      "isLiveSynced": false
-    },
-    {
-      "id": "nexus-ecommerce-recommender",
-      "title": "NEXUS ECOMMERCE RECOMMENDER",
-      "repoName": "nexus-ecommerce-recommender",
-      "category": "AI / ML & GenAI",
-      "featured": false,
-      "metric": "Python",
-      "accent": "gold",
-      "description": "NEXUS: Intelligent E-Commerce Product Recommendation Engine with Serendipity Mode & Reasoning Lab",
-      "highlights": [
-        "NEXUS: Intelligent E-Commerce Product Recommendation Engine with Serendipity Mode & Reasoning Lab"
+        "Automated Python ETL processing 500,000+ industrial IoT telemetry & downtime events into partitioned PostgreSQL star schemas.",
+        "Tracks Availability, Performance, Quality (OEE), MTBF & MTTR with strict data-quality quarantine.",
+        "Interactive executive analytics UI deployed live on Vercel + Apache Superset / Power BI schemas."
       ],
       "stack": [
-        "Python"
+        "Python",
+        "PostgreSQL 16",
+        "FastAPI",
+        "React",
+        "Star Schema",
+        "Superset"
       ],
       "language": "Python",
       "topics": [],
       "stars": 0,
-      "repoUrl": "https://github.com/THAKURSAHAB9910/nexus-ecommerce-recommender",
-      "liveUrl": "",
-      "updatedAt": "2026-11-15",
-      "createdAt": "2026-11-15",
+      "repoUrl": "https://github.com/THAKURSAHAB9910/FactoryPulse",
+      "liveUrl": "https://factorypulse.vercel.app",
+      "updatedAt": "2026-09-17",
       "isLiveSynced": false
+    },
+    {
+      "id": "NEARMISS",
+      "title": "NEARMISS",
+      "repoName": "NEARMISS",
+      "category": "DATA & ML",
+      "featured": true,
+      "curated": true,
+      "image": "assets/projects/NEARMISS.png",
+      "metric": "93% Accuracy \u00b7 SHAP XAI",
+      "accent": "mint",
+      "description": "Predictive industrial safety precursor warning, anomaly detection & SHAP root-cause attribution platform",
+      "highlights": [
+        "Predictive industrial safety precursor engine using Random Forest, Isolation Forest, and SMOTE class balancing.",
+        "SHAP TreeExplainer root-cause attribution exposing top operational hazard drivers before incidents occur.",
+        "Interactive telemetry risk dashboard deployed live on GitHub Pages."
+      ],
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "SHAP",
+        "SMOTE",
+        "Isolation Forest",
+        "Pandas"
+      ],
+      "language": "Python",
+      "topics": [
+        "anomaly-detection",
+        "machine-learning",
+        "python",
+        "scikit-learn",
+        "shap"
+      ],
+      "stars": 0,
+      "repoUrl": "https://github.com/THAKURSAHAB9910/NEARMISS",
+      "liveUrl": "https://thakursahab9910.github.io/NEARMISS/",
+      "updatedAt": "2026-12-11",
+      "isLiveSynced": false
+    },
+    {
+      "id": "fortress-qa-platform",
+      "title": "FORTRESS QA",
+      "repoName": "fortress-qa-platform",
+      "category": "RELIABILITY",
+      "featured": true,
+      "curated": true,
+      "image": "assets/projects/fortress-qa-platform.png",
+      "metric": "65/65 CI Checks \u00b7 PostgreSQL RLS",
+      "accent": "gold",
+      "description": "FORTRESS QA \u2014 Multi-Tenant Security & Reliability Testing Platform by Vishesh",
+      "highlights": [
+        "Automated Playwright & Vitest Page Object Model verification platform achieving 65/65 passing checks in GitHub Actions CI.",
+        "Proves PostgreSQL 16 Row-Level Security (RLS) tenant isolation and blocks IDOR, privilege escalation, and prompt injection.",
+        "Fastify + TypeScript backend and Next.js security lab deployed live."
+      ],
+      "stack": [
+        "TypeScript",
+        "Playwright",
+        "Vitest",
+        "Fastify",
+        "Next.js",
+        "PostgreSQL RLS"
+      ],
+      "language": "TypeScript",
+      "topics": [
+        "multi-tenancy",
+        "playwright",
+        "postgresql-rls",
+        "sdet",
+        "security-testing",
+        "typescript"
+      ],
+      "stars": 0,
+      "repoUrl": "https://github.com/THAKURSAHAB9910/fortress-qa-platform",
+      "liveUrl": "https://fortress-qa-platform.vercel.app",
+      "updatedAt": "2026-11-27",
+      "isLiveSynced": false
+    },
+    {
+      "id": "GIGLEDGER",
+      "title": "GIGLEDGER",
+      "repoName": "GIGLEDGER",
+      "category": "RELIABILITY",
+      "featured": true,
+      "curated": true,
+      "image": "assets/projects/GIGLEDGER.png",
+      "metric": "250,000+ Entries \u00b7 41/41 Pytest",
+      "accent": "cream",
+      "description": "Double-entry financial ledger & payout reconciliation engine processing 250K+ transactions in Python, PostgreSQL & Superset",
+      "highlights": [
+        "ACID-compliant double-entry financial ledger enforcing zero-variance debit/credit balance across 250K+ transactions.",
+        "Automated payout reconciliation engine detecting split-settlement discrepancies with immutable audit logs.",
+        "41/41 automated pytest checks and Apache Superset financial reconciliation views."
+      ],
+      "stack": [
+        "Python",
+        "PostgreSQL 16",
+        "FastAPI",
+        "Apache Superset",
+        "Pytest",
+        "Docker"
+      ],
+      "language": "Python",
+      "topics": [
+        "analytics",
+        "double-entry-ledger",
+        "fintech",
+        "postgresql",
+        "pytest",
+        "python"
+      ],
+      "stars": 0,
+      "repoUrl": "https://github.com/THAKURSAHAB9910/GIGLEDGER",
+      "liveUrl": "https://thakursahab9910.github.io/GIGLEDGER/",
+      "updatedAt": "2026-12-11",
+      "isLiveSynced": false
+    }
+  ],
+  "resumes": [
+    {
+      "label": "GENERAL RESUME",
+      "sub": "Systems, Software & Architecture \u00b7 PDF",
+      "file": "assets/Vishesh_Tomar_General_Resume.pdf",
+      "filename": "Vishesh_Tomar_General_Resume.pdf"
+    },
+    {
+      "label": "SPECIALISED RESUME",
+      "sub": "Data Science, AI/ML & Agentic AI \u00b7 PDF",
+      "file": "assets/Vishesh_Tomar_AI_ML_DataScience_Resume.pdf",
+      "filename": "Vishesh_Tomar_AI_ML_DataScience_Resume.pdf"
     }
   ]
 }

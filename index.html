@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VISHESH TOMAR® — Full-Stack, AI/ML &amp; SDET Portfolio</title>
-  <meta name="description" content="Vishesh Tomar (THAKURSAHAB9910) — B.Tech CSE '27 building C++20 distributed systems, Multi-Agent RAG AI, 500K+ Data Analytics star schemas &amp; Playwright security automation." />
+  <title>VISHESH TOMAR® — Engineering Portfolio</title>
+  <meta name="description" content="Vishesh Tomar (THAKURSAHAB9910) — Architect. Build. Ship. Deterministic systems, intelligent engines, and production-grade software." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,52 +12,71 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <!-- Custom interactive magnetic cursor -->
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
   <!-- Scroll progress hairline -->
   <div class="top-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <!-- Top-most Lime Marquee Ticker Bar (Exact MONTGOMERY Layout) -->
+  <div class="kinetic-ticker top-ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>ARCHITECT · BUILD · SHIP</span><em class="star">•</em>
+      <span>WRITING CODE</span><em class="star">•</em>
+      <span>BREAKING CODE</span><em class="star">•</em>
+      <span>FIXING CODE</span><em class="star">•</em>
+      <span>COVERING WITH TESTS</span><em class="star">•</em>
+      <span>SYSTEMS</span><em class="star">•</em>
+      <span>DATA &amp; ML</span><em class="star">•</em>
+      <span>ARCHITECT · BUILD · SHIP</span><em class="star">•</em>
+      <span>WRITING CODE</span><em class="star">•</em>
+      <span>BREAKING CODE</span><em class="star">•</em>
+      <span>FIXING CODE</span><em class="star">•</em>
+      <span>COVERING WITH TESTS</span><em class="star">•</em>
+    </div>
+  </div>
 
   <!-- Sticky Scrollspy Navigation -->
   <header class="site-nav" id="site-nav">
     <div class="nav-inner container">
-      <a href="#hero" class="brand">
+      <a href="#hero" class="brand magnetic">
         <span class="brand-word">VISHESH<sup>®</sup></span>
-        <span class="sync-pill" id="live-sync-status" title="Auto-synced with GitHub">
-          <span class="sync-dot"></span>
-          <span id="live-sync-label">GITHUB SYNC</span>
-        </span>
       </a>
 
       <nav class="nav-links" aria-label="Primary sections">
         <a href="#stack" class="nav-link" data-section="stack">STACK</a>
-        <a href="#impact" class="nav-link" data-section="impact">IMPACT</a>
-        <a href="#work" class="nav-link" data-section="work">WORK</a>
-        <a href="#credentials" class="nav-link" data-section="credentials">CREDENTIALS</a>
-        <a href="#process" class="nav-link" data-section="process">PROCESS</a>
+        <a href="#impact" class="nav-link" data-section="impact">PROOF</a>
+        <a href="#work" class="nav-link" data-section="work">SYSTEMS</a>
+        <a href="#credentials" class="nav-link" data-section="credentials">TRACK RECORD</a>
+        <a href="#resumes" class="nav-link" data-section="resumes">RESUMES</a>
+        <a href="#process" class="nav-link" data-section="process">CRAFT</a>
       </nav>
 
       <div class="nav-actions">
-        <button class="nav-cv-btn" id="open-resumes-btn" type="button">RESUMES (PDF)</button>
-        <a href="#contact" class="btn-lime btn-nav">SAY HELLO <span>→</span></a>
+        <a href="#contact" class="btn-lime btn-nav magnetic">SAY HELLO <span>→</span></a>
       </div>
 
       <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Toggle menu">MENU</button>
     </div>
     <div class="mobile-drawer" id="mobile-drawer">
       <a href="#stack" class="mobile-link">STACK</a>
-      <a href="#impact" class="mobile-link">IMPACT</a>
-      <a href="#work" class="mobile-link">WORK</a>
-      <a href="#credentials" class="mobile-link">CREDENTIALS</a>
-      <a href="#process" class="mobile-link">PROCESS</a>
+      <a href="#impact" class="mobile-link">PROOF</a>
+      <a href="#work" class="mobile-link">SYSTEMS</a>
+      <a href="#credentials" class="mobile-link">TRACK RECORD</a>
+      <a href="#resumes" class="mobile-link">RESUMES &amp; LET'S CONNECT</a>
+      <a href="#process" class="mobile-link">CRAFT</a>
       <a href="#contact" class="mobile-link highlight">SAY HELLO →</a>
     </div>
   </header>
 
   <main>
-    <!-- HERO -->
+    <!-- HERO (Exact MONTGOMERY First Screen Layout) -->
     <section class="hero section" id="hero">
       <div class="container">
         <div class="meta-strip">
-          <span class="mono-meta" id="meta-left">THAKURSAHAB9910.DEV — FULLSTACK · AI/ML · SDET</span>
-          <span class="mono-meta" id="meta-right">NEW DELHI, IN · IST · B.TECH CSE '27</span>
+          <span class="mono-meta" id="meta-left">THAKURSAHAB9910.DEV — ARCHITECT · BUILD · SHIP</span>
+          <span class="mono-meta" id="meta-right">NEW DELHI, INDIA · IST</span>
         </div>
         <div class="dashed-rule"></div>
 
@@ -68,61 +87,24 @@
               <span class="word-line reveal-mask"><span class="word-inner">TOMAR</span></span>
             </h1>
 
-            <!-- Center circular DEV badge -->
+            <!-- Center circular animated ENG badge (MONTGOMERY style) -->
             <div class="hero-dev-badge" aria-hidden="true">
-              <div class="dev-ring"></div>
-              <span class="dev-text">DEV</span>
+              <span class="dev-text">ENG</span>
             </div>
-
-            <p class="hero-tagline" id="hero-tagline">
-              B.Tech CSE '27 engineer building C++20 WAL engines, multi-agent LangGraph RAG systems, 500K+ IoT warehouses &amp; zero-leakage Playwright RLS suites.
-            </p>
 
             <div class="hero-ctas">
-              <a href="#work" class="btn-lime btn-lg">EXPLORE WORK <span>→</span></a>
-              <a href="#impact" class="btn-outline btn-lg">SCALE &amp; PROOF</a>
-              <button type="button" class="btn-outline btn-lg" id="hero-resume-btn">RESUME VAULT</button>
-            </div>
-
-            <div class="hero-quick-links">
-              <a href="https://github.com/THAKURSAHAB9910" target="_blank" rel="noopener">GITHUB / THAKURSAHAB9910 ↗</a>
-              <a href="https://www.linkedin.com/in/vishesh-tomar09" target="_blank" rel="noopener">LINKEDIN ↗</a>
-              <a href="https://github.com/Priyanshu-byte-coder/devtrack" target="_blank" rel="noopener">OSS / DEVTRACK ↗</a>
+              <a href="#work" class="btn-lime btn-lg magnetic">EXPLORE SYSTEMS <span>→</span></a>
+              <a href="#impact" class="btn-outline btn-lg magnetic">CHAOS &amp; RIGOR STATS</a>
             </div>
           </div>
 
-          <!-- Editorial Architectural Card (Right Side Overlapping Target) -->
+          <!-- Clean MONTGOMERY-style Full-Bleed Portrait Card Overlapping Wordmark -->
           <div class="hero-card-wrap">
-            <article class="hero-dossier-card">
-              <div class="dossier-top">
-                <span class="dossier-code">// ENGINEER PROFILE · 2027</span>
-                <span class="dossier-status"><span class="dot"></span> OPEN TO ROLES</span>
-              </div>
-
-              <div class="dossier-monogram-stage">
-                <div class="dossier-grid-bg"></div>
-                <div class="dossier-monogram">VT</div>
-                <div class="dossier-chip chip-1">C++20 · JAVA 21</div>
-                <div class="dossier-chip chip-2">LANGGRAPH · RAG</div>
-                <div class="dossier-chip chip-3">PLAYWRIGHT · RLS</div>
-              </div>
-
-              <div class="dossier-metrics">
-                <div>
-                  <strong id="hero-stat-repos">20</strong>
-                  <span>PUBLIC REPOS</span>
-                </div>
-                <div>
-                  <strong id="hero-stat-live">10</strong>
-                  <span>LIVE APPS</span>
-                </div>
-                <div>
-                  <strong>300+</strong>
-                  <span>LEETCODE DSA</span>
-                </div>
-              </div>
-
-              <div class="dossier-pill">// THE DEV YOU CAN TRUST WITH PROD</div>
+            <article class="hero-dossier-card tilt-3d" id="hero-tilt-card">
+              <div class="tilt-glare"></div>
+              <img src="./assets/vishesh_photo.jpg" alt="Vishesh Tomar" class="vishesh-portrait-img" />
+              <div class="photo-vignette"></div>
+              <div class="dossier-pill">// THE ENGINEER YOU CAN TRUST WITH PROD</div>
             </article>
           </div>
         </div>
@@ -132,35 +114,35 @@
     <!-- DARK MANIFESTO BAND -->
     <section class="manifesto-band">
       <div class="container">
-        <p class="eyebrow-mono light">// ENGINEERING MANIFESTO</p>
+        <p class="eyebrow-mono light">// ENGINEERING CREDO</p>
 
         <h2 class="manifesto-title">
-          <span class="m-line">I ARCHITECT <mark class="hl-lime">SYSTEMS.</mark></span>
-          <span class="m-line">I TRAIN <mark class="hl-mint">AI AGENTS.</mark></span>
-          <span class="m-line">I AUTOMATE <mark class="hl-gold">QUALITY.</mark></span>
+          <span class="m-line">DESIGN WITH <mark class="hl-lime">CLARITY.</mark></span>
+          <span class="m-line">ENGINEER FOR <mark class="hl-mint">SCALE.</mark></span>
+          <span class="m-line">PROVE EVERY <mark class="hl-gold">INVARIANT.</mark></span>
         </h2>
 
         <div class="manifesto-foot">
           <p class="manifesto-copy">
-            No toy wrappers or fragile demos. Every repository is backed by deterministic tests, dimensional PostgreSQL schemas, strict latency budgets, and automated GitHub Actions CI.
+            “Good engineering is not how much complexity you can add — it is how much uncertainty you can eliminate.” Every flagship system ships with measurable throughput, clean schemas, and automated CI verification.
           </p>
           <div class="manifesto-sync-box">
-            <span class="mono-badge dark-badge">AUTO-SYNC PIPELINE ACTIVE</span>
-            <p class="sync-sub" id="manifesto-sync-time">New GitHub repositories automatically index into this portfolio via Actions cron + live REST API.</p>
+            <span class="mono-badge dark-badge">CURATED + AUTO-SYNC ACTIVE</span>
+            <p class="sync-sub" id="manifesto-sync-time">Showcasing the 8 strongest flagship architectures — while newly created future GitHub repositories auto-index seamlessly.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- (01) WHAT I WORK WITH -->
+    <!-- (01) WHAT I BUILD WITH -->
     <section class="stack-section section" id="stack">
       <div class="container">
         <div class="sec-head-row">
           <div>
-            <p class="eyebrow-mono">(01) // LANGUAGES, SYSTEMS &amp; STACK</p>
-            <h2 class="sec-title">WHAT I WORK WITH</h2>
+            <p class="eyebrow-mono">(01) // ARCHITECTURE, LANGUAGES &amp; TOOLING</p>
+            <h2 class="sec-title">WHAT I BUILD WITH</h2>
           </div>
-          <button type="button" class="btn-outline btn-sm" id="force-sync-btn">↻ SYNC GITHUB NOW</button>
+          <button type="button" class="btn-outline btn-sm magnetic" id="force-sync-btn">↻ SYNC GITHUB NOW</button>
         </div>
 
         <div class="dashed-rule"></div>
@@ -178,68 +160,75 @@
       </div>
     </section>
 
-    <!-- BEFORE & AFTER -> SCALE & PROOF -->
+    <!-- CHAOS & RIGOR (WITH ANIMATED PORTRAIT & MEASURED BENCHMARKS) -->
     <section class="impact-section section" id="impact">
       <div class="container">
         <div class="before-after-head">
           <h2 class="ba-title">
-            <span>PROTOTYPE</span>
+            <span>CHAOS</span>
             <span class="amp-badge">&amp;</span>
-            <span>PROD</span>
+            <span>RIGOR</span>
           </h2>
-          <p class="mono-meta">// VERIFIED METRICS ACROSS CI PIPELINES, DATA WAREHOUSES &amp; SYSTEMS</p>
+          <p class="mono-meta">// MEASURED BENCHMARKS ACROSS CI PIPELINES, STORAGE ENGINES &amp; TELEMETRY</p>
         </div>
 
         <div class="ba-grid">
-          <article class="ba-card ba-before">
+          <article class="ba-card ba-before tilt-card">
             <div class="ba-log-window">
-              <div class="ba-win-bar"><span></span><span></span><span></span><em>dev-logs.stderr</em></div>
+              <div class="ba-win-bar"><span></span><span></span><span></span><em>fragile-runtime.stderr</em></div>
               <pre class="ba-terminal">[02:14:09] ERR: cross-tenant SELECT leaked row
 [02:14:11] WARN: unindexed scan 4.8s p99
 [02:14:15] FAIL: zero reconciliation checks
-[02:14:18] CRASH: unbuffered message drop</pre>
+[02:14:18] CRASH: unbuffered message drop
+[02:14:21] PANIC: untested schema drift in prod</pre>
             </div>
-            <div class="ba-card-pill light-pill">BEFORE: UNTESTED PROTOTYPES &amp; FRAGILE PIPELINES</div>
+            <div class="ba-card-pill light-pill">FRAGILE CODE: HOPE-DRIVEN DEPLOYMENTS</div>
           </article>
 
-          <article class="ba-card ba-after">
-            <div class="ba-metrics-collage">
-              <div class="mini-kpi"><span>FORTRESS QA</span><strong>65/65 CI PASS</strong></div>
-              <div class="mini-kpi"><span>RELAYFORGE WAL</span><strong>45,000+ MSG/S</strong></div>
-              <div class="mini-kpi"><span>FACTORYPULSE</span><strong>500,000+ ROWS</strong></div>
-              <div class="mini-kpi"><span>GIGLEDGER</span><strong>ZERO VARIANCE</strong></div>
+          <article class="ba-card ba-after tilt-card">
+            <div class="ba-after-layout">
+              <div class="ba-portrait-badge">
+                <img src="./assets/vishesh_photo.jpg" alt="Vishesh Tomar — Engineering Craft" />
+                <span class="ba-live-chip">VERIFIED CRAFT</span>
+              </div>
+              <div class="ba-metrics-collage">
+                <div class="mini-kpi"><span>FORTRESS ENGINE</span><strong>65/65 CI PASS</strong></div>
+                <div class="mini-kpi"><span>RELAYFORGE WAL</span><strong>45,000+ MSG/S</strong></div>
+                <div class="mini-kpi"><span>FACTORYPULSE</span><strong>500,000+ ROWS</strong></div>
+                <div class="mini-kpi"><span>GIGLEDGER</span><strong>ZERO VARIANCE</strong></div>
+              </div>
             </div>
-            <div class="ba-card-pill dark-pill">AFTER: RLS ENFORCED, GREEN CI &amp; MEASURED SCALE</div>
+            <div class="ba-card-pill dark-pill">DISCIPLINED CRAFT: RLS ENFORCED &amp; GREEN CI</div>
           </article>
         </div>
 
         <!-- Warm Gold Stat Strip -->
         <div class="gold-stat-strip" id="gold-stat-strip">
           <div class="stat-cell">
-            <span class="stat-label">CI &amp; TEST COVERAGE</span>
+            <span class="stat-label">CI VERIFICATION PASS</span>
             <div class="stat-value-row">
               <span class="stat-before">0% →</span>
-              <span class="stat-box count-up" data-target="100" data-suffix="%">0%</span>
+              <span class="stat-box count-up" data-target="100" data-suffix="%">100%</span>
             </div>
           </div>
           <div class="stat-cell">
             <span class="stat-label">THROUGHPUT (MSG/SEC)</span>
             <div class="stat-value-row">
               <span class="stat-before">SYNC →</span>
-              <span class="stat-box count-up" data-target="45" data-suffix="K+">0K+</span>
+              <span class="stat-box count-up" data-target="45" data-suffix="K+">45K+</span>
             </div>
           </div>
           <div class="stat-cell">
-            <span class="stat-label">IOT EVENTS WAREHOUSED</span>
+            <span class="stat-label">TELEMETRY PROCESSED</span>
             <div class="stat-value-row">
               <span class="stat-before">RAW →</span>
-              <span class="stat-box count-up" data-target="500" data-suffix="K+">0K+</span>
+              <span class="stat-box count-up" data-target="500" data-suffix="K+">500K+</span>
             </div>
           </div>
           <div class="stat-cell">
-            <span class="stat-label">PUBLIC GITHUB REPOS</span>
+            <span class="stat-label">GITHUB SYSTEMS ARCHIVE</span>
             <div class="stat-value-row">
-              <span class="stat-before">LIVE →</span>
+              <span class="stat-before">SHIPPED →</span>
               <span class="stat-box" id="gold-repo-count">20</span>
             </div>
           </div>
@@ -247,34 +236,34 @@
       </div>
     </section>
 
-    <!-- (02) SELECTED WORK (HORIZONTAL SIDEWAYS TRACK + FILTERABLE CATALOG) -->
+    <!-- (02) CURATED FLAGSHIP ARCHITECTURE (ONLY 8 BEST PROJECTS — 1-2 PER DOMAIN) -->
     <section class="work-section section" id="work">
       <div class="container">
         <div class="sec-head-row">
           <div>
-            <p class="eyebrow-mono">(02) // SELECTED WORK · SCROLL SIDEWAYS →</p>
-            <h2 class="sec-title">ENGINEERED PROJECTS</h2>
+            <p class="eyebrow-mono">(02) // CURATED FLAGSHIP SYSTEMS · 1–2 BEST PER DOMAIN →</p>
+            <h2 class="sec-title">SELECTED ARCHITECTURE</h2>
           </div>
           <div class="track-controls">
-            <button class="circle-arrow" id="track-prev" type="button" aria-label="Scroll left">←</button>
-            <button class="circle-arrow" id="track-next" type="button" aria-label="Scroll right">→</button>
+            <button class="circle-arrow magnetic" id="track-prev" type="button" aria-label="Scroll left">←</button>
+            <button class="circle-arrow magnetic" id="track-next" type="button" aria-label="Scroll right">→</button>
           </div>
         </div>
 
-        <!-- Role Filter & Search Bar -->
+        <!-- Architecture Domain Filter (Exact match with curated categories) -->
         <div class="filter-bar">
           <div class="role-pills" id="role-pills">
-            <button class="role-pill active" data-cat="ALL">ALL REPOS</button>
-            <button class="role-pill" data-cat="Software Dev">SOFTWARE DEV</button>
-            <button class="role-pill" data-cat="AI / ML & GenAI">AI / ML &amp; GENAI</button>
-            <button class="role-pill" data-cat="Data & BI">DATA &amp; BI</button>
-            <button class="role-pill" data-cat="QA / SDET">QA / SDET</button>
+            <button class="role-pill active" data-cat="ALL">ALL FLAGSHIPS</button>
+            <button class="role-pill" data-cat="CORE SYSTEMS">CORE SYSTEMS</button>
+            <button class="role-pill" data-cat="AI &amp; AGENTS">AI &amp; AGENTS</button>
+            <button class="role-pill" data-cat="DATA &amp; ML">DATA &amp; ML</button>
+            <button class="role-pill" data-cat="RELIABILITY">RELIABILITY</button>
           </div>
-          <input type="search" id="project-search" class="mono-search" placeholder="// FILTER BY TECH OR NAME..." aria-label="Filter projects" />
+          <input type="search" id="project-search" class="mono-search" placeholder="// SEARCH FLAGSHIPS OR STACK..." aria-label="Filter projects" />
         </div>
       </div>
 
-      <!-- Horizontal Sideways Card Track -->
+      <!-- Horizontal Sideways Visual Card Track -->
       <div class="work-track-outer">
         <div class="work-track" id="work-track"></div>
       </div>
@@ -282,19 +271,18 @@
       <div class="container">
         <div class="track-footer">
           <div class="track-dots" id="track-dots"></div>
-          <span class="mono-meta" id="work-count-label">SHOWING FEATURED + AUTO-SYNCED REPOSITORIES</span>
+          <span class="mono-meta" id="work-count-label">CURATED FLAGSHIP BUILDS</span>
         </div>
 
-        <!-- Compact Full Index Grid -->
         <div class="all-repos-head">
-          <span class="eyebrow-mono">// COMPLETE LIVE REPOSITORY INDEX</span>
-          <span class="mono-meta" id="sync-badge-detail">SOURCE: GITHUB.COM/THAKURSAHAB9910</span>
+          <span class="eyebrow-mono">// FLAGSHIP VISUAL OVERVIEW · CLICK ANY SYSTEM TO INSPECT</span>
+          <a href="https://github.com/THAKURSAHAB9910?tab=repositories" target="_blank" rel="noopener" class="mono-meta repo-ext-link">GITHUB.COM/THAKURSAHAB9910 ↗</a>
         </div>
-        <div class="repo-index-grid" id="repo-index-grid"></div>
+        <div class="flagship-thumb-grid" id="flagship-thumb-grid"></div>
       </div>
     </section>
 
-    <!-- CREDENTIALS, EXPERIENCE & RESUMES -->
+    <!-- CREDENTIALS & TRACK RECORD -->
     <section class="credentials-section section" id="credentials">
       <div class="container">
         <p class="eyebrow-mono">// VERIFIED SIMULATIONS, CERTIFICATIONS &amp; LEADERSHIP</p>
@@ -303,54 +291,95 @@
 
         <div class="cred-grid">
           <div class="cred-col">
-            <h3 class="sub-mono-head">EXPERIENCE &amp; CERTIFICATIONS</h3>
+            <h3 class="sub-mono-head">INDUSTRY SIMULATIONS &amp; CERTIFICATIONS</h3>
             <div class="cred-list" id="cred-list"></div>
           </div>
           <div class="cred-col">
-            <h3 class="sub-mono-head">LEADERSHIP, AWARDS &amp; EDUCATION</h3>
+            <h3 class="sub-mono-head">LEADERSHIP, HONORS &amp; EDUCATION</h3>
             <div class="ach-list" id="ach-list"></div>
             <div class="edu-box" id="edu-box"></div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <!-- Instant Resume Download Vault -->
-        <div class="resume-strip" id="resumes">
+    <!-- RESUMES & LET'S CONNECT (2 RESUMES + DIRECT CHANNELS) -->
+    <section class="resumes-connect-section section" id="resumes">
+      <div class="container">
+        <div class="sec-head-row">
           <div>
-            <span class="eyebrow-mono">// ROLE-TARGETED ATS RESUMES</span>
-            <h3 class="resume-strip-title">DOWNLOAD VERIFIED PDF RESUME</h3>
+            <p class="eyebrow-mono">// CURRICULUM VITAE &amp; DIRECT ENGINEERING CHANNELS</p>
+            <h2 class="sec-title">RESUMES &amp; LET'S CONNECT</h2>
           </div>
-          <div class="resume-buttons" id="resume-buttons"></div>
+          <span class="mono-meta">“TALK IS CHEAP. SHOW ME THE ARCHITECTURE &amp; GREEN CI.”</span>
+        </div>
+        <div class="dashed-rule"></div>
+
+        <div class="resumes-connect-grid">
+          <!-- Left: Exactly 2 Resumes (General + Specialized Data Science / AI-ML / Agentic) -->
+          <div class="rc-resumes-box">
+            <span class="eyebrow-mono">// SELECT RESUME EDITION (PDF)</span>
+            <div class="rc-resume-cards" id="rc-resume-cards"></div>
+          </div>
+
+          <!-- Right: Let's Connect Platforms -->
+          <div class="rc-connect-box">
+            <span class="eyebrow-mono">// LET'S CONNECT</span>
+            <div class="rc-connect-links">
+              <a href="https://github.com/THAKURSAHAB9910" target="_blank" rel="noopener" class="rc-link-row magnetic">
+                <div>
+                  <strong>GITHUB</strong>
+                  <span>github.com/THAKURSAHAB9910</span>
+                </div>
+                <span class="rc-arrow">↗</span>
+              </a>
+              <a href="https://www.linkedin.com/in/vishesh-tomar09" target="_blank" rel="noopener" class="rc-link-row magnetic">
+                <div>
+                  <strong>LINKEDIN</strong>
+                  <span>linkedin.com/in/vishesh-tomar09</span>
+                </div>
+                <span class="rc-arrow">↗</span>
+              </a>
+              <a href="mailto:visheshrajput9310@gmail.com" class="rc-link-row magnetic">
+                <div>
+                  <strong>DIRECT EMAIL</strong>
+                  <span>visheshrajput9310@gmail.com</span>
+                </div>
+                <span class="rc-arrow">✉</span>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- (03) HOW I WORK -->
+    <!-- (03) HOW SYSTEMS GET BUILT -->
     <section class="process-section section" id="process">
       <div class="container">
-        <p class="eyebrow-mono">(03) // 4 STEPS, NO MAGIC</p>
-        <h2 class="sec-title">HOW THE WORK GOES</h2>
+        <p class="eyebrow-mono">(03) // 4 PRINCIPLES, ZERO MAGIC</p>
+        <h2 class="sec-title">HOW SYSTEMS GET BUILT</h2>
         <div class="dashed-rule"></div>
 
         <div class="process-grid">
-          <article class="proc-step">
+          <article class="proc-step tilt-card">
             <div class="step-circle">01</div>
-            <h3>ARCHITECT</h3>
-            <p>Define schemas, SLAs, threat models &amp; system contracts before writing application code.</p>
+            <h3>DECONSTRUCT</h3>
+            <p>Define data contracts, failure modes, latency budgets &amp; invariants before writing line one.</p>
           </article>
-          <article class="proc-step">
+          <article class="proc-step tilt-card">
             <div class="step-circle">02</div>
-            <h3>IMPLEMENT</h3>
-            <p>Write clean, typed modules in C++20, Python/FastAPI, Java or TypeScript with zero hidden state.</p>
+            <h3>ENGINEER</h3>
+            <p>Build modular, strongly-typed cores in C++20, Python, Java or TypeScript with zero hidden state.</p>
           </article>
-          <article class="proc-step">
+          <article class="proc-step tilt-card">
             <div class="step-circle">03</div>
-            <h3>VERIFY &amp; BENCH</h3>
-            <p>Prove behavior using Playwright POMs, pytest, SHAP attribution, Valgrind &amp; RLS boundary tests.</p>
+            <h3>STRESS-TEST</h3>
+            <p>Prove correctness under load with automated suites, memory audits, and strict boundary checks.</p>
           </article>
-          <article class="proc-step">
+          <article class="proc-step tilt-card">
             <div class="step-circle">04</div>
-            <h3>SHIP &amp; MONITOR</h3>
-            <p>Containerize with Docker, automate GitHub Actions CI &amp; expose Prometheus telemetry.</p>
+            <h3>SHIP &amp; OBSERVE</h3>
+            <p>Containerize, wire continuous verification in GitHub Actions, and expose live telemetry.</p>
           </article>
         </div>
       </div>
@@ -362,11 +391,11 @@
     <div class="container">
       <div class="footer-top">
         <div>
-          <p class="eyebrow-mono">// OPEN FOR INTERNSHIPS &amp; NEW GRAD 2027 ROLES</p>
-          <h2 class="footer-display">LET'S SHIP PROD<span class="lime-dot">.</span></h2>
+          <p class="eyebrow-mono">// THINK BIG · ENGINEER DEEP · SHIP CLEAN</p>
+          <h2 class="footer-display">LET'S BUILD REAL<span class="lime-dot">.</span></h2>
         </div>
         <div class="footer-cta-stack">
-          <a href="mailto:visheshrajput9310@gmail.com" class="btn-lime btn-lg">visheshrajput9310@gmail.com ↗</a>
+          <a href="mailto:visheshrajput9310@gmail.com" class="btn-lime btn-lg magnetic">visheshrajput9310@gmail.com ↗</a>
           <div class="footer-meta-links">
             <a href="tel:+919310241331">+91 9310241331</a>
             <a href="https://github.com/THAKURSAHAB9910" target="_blank" rel="noopener">GITHUB</a>
@@ -387,10 +416,13 @@
     <div class="modal-card">
       <div class="modal-head">
         <div>
-          <span class="eyebrow-mono" id="m-category">CATEGORY</span>
+          <span class="eyebrow-mono" id="m-category">DOMAIN</span>
           <h3 class="modal-title" id="m-title">PROJECT</h3>
         </div>
         <button class="modal-close" id="m-close" type="button" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-visual-wrap" id="m-visual-wrap">
+        <img id="m-img" src="" alt="" />
       </div>
       <div class="modal-body">
         <div class="modal-metric-pill" id="m-metric">METRIC</div>
