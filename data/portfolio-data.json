@@ -1,6 +1,6 @@
 {
   "githubUsername": "THAKURSAHAB9910",
-  "generatedAt": "2026-12-12T21:16:37Z",
+  "generatedAt": "2026-12-14T23:01:56Z",
   "profile": {
     "firstName": "VISHESH",
     "lastName": "TOMAR",
@@ -33,8 +33,8 @@
     "eventsProcessed": "500K+",
     "ciTests": "65/65",
     "publicRepos": 20,
-    "liveApps": 7,
-    "curatedCount": 8
+    "liveApps": 8,
+    "curatedCount": 9
   },
   "skillBands": [
     {
@@ -200,7 +200,7 @@
     ],
     [
       "typescript",
-      6
+      7
     ],
     [
       "scikit-learn",
@@ -364,6 +364,30 @@
     ]
   ],
   "projects": [
+    {
+      "id": "zepto-flowguard",
+      "title": "ZEPTO FLOWGUARD",
+      "repoName": "zepto-flowguard",
+      "category": "DATA & ML",
+      "featured": true,
+      "image": "",
+      "metric": "TypeScript",
+      "accent": "mint",
+      "description": "Evidence-grounded data-contract compatibility, verified lineage, and risk governance platform",
+      "highlights": [
+        "Evidence-grounded data-contract compatibility, verified lineage, and risk governance platform"
+      ],
+      "stack": [
+        "TypeScript"
+      ],
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/THAKURSAHAB9910/zepto-flowguard",
+      "liveUrl": "https://zepto-flowguard.vercel.app",
+      "updatedAt": "2026-12-14",
+      "isLiveSynced": true
+    },
     {
       "id": "RelayForge",
       "title": "RELAYFORGE",
