@@ -1,6 +1,6 @@
 {
   "githubUsername": "THAKURSAHAB9910",
-  "generatedAt": "2026-12-19T20:38:57Z",
+  "generatedAt": "2026-12-20T02:35:01Z",
   "profile": {
     "firstName": "VISHESH",
     "lastName": "TOMAR",
@@ -34,7 +34,7 @@
     "ciTests": "65/65",
     "publicRepos": 20,
     "liveApps": 8,
-    "curatedCount": 9
+    "curatedCount": 10
   },
   "skillBands": [
     {
@@ -196,7 +196,7 @@
   "autoDetectedSkills": [
     [
       "python",
-      13
+      14
     ],
     [
       "typescript",
@@ -364,6 +364,30 @@
     ]
   ],
   "projects": [
+    {
+      "id": "Staffline",
+      "title": "STAFFLINE",
+      "repoName": "Staffline",
+      "category": "CORE SYSTEMS",
+      "featured": true,
+      "image": "",
+      "metric": "Python",
+      "accent": "lime",
+      "description": "Healthcare workforce credential verification and operations management platform.",
+      "highlights": [
+        "Healthcare workforce credential verification and operations management platform."
+      ],
+      "stack": [
+        "Python"
+      ],
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "repoUrl": "https://github.com/THAKURSAHAB9910/Staffline",
+      "liveUrl": "",
+      "updatedAt": "2026-12-19",
+      "isLiveSynced": true
+    },
     {
       "id": "zepto-flowguard",
       "title": "ZEPTO FLOWGUARD",
