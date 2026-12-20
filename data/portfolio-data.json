@@ -1,6 +1,6 @@
 {
   "githubUsername": "THAKURSAHAB9910",
-  "generatedAt": "2026-12-20T17:37:39Z",
+  "generatedAt": "2026-12-20T16:25:39Z",
   "profile": {
     "firstName": "VISHESH",
     "lastName": "TOMAR",
@@ -370,18 +370,36 @@
       "repoName": "Staffline",
       "category": "CORE SYSTEMS",
       "featured": true,
-      "image": "",
-      "metric": "Python",
+      "curated": true,
+      "image": "assets/projects/Staffline.png",
+      "metric": "43 Pytest + 8 E2E \u00b7 18 Routes",
       "accent": "lime",
-      "description": "Healthcare workforce credential verification and operations management platform.",
+      "description": "Role-aware healthcare workforce operations, credential verification, Risk Radar, What-If simulation, and policy RAG platform deployed on Vercel, Render, and Supabase.",
       "highlights": [
-        "Healthcare workforce credential verification and operations management platform."
+        "End-to-end RBAC workforce platform (STAFF, MANAGER, ADMIN) with server-enforced credential lifecycle state machine, department isolation, private Supabase Storage, and append-only audit logs.",
+        "Policy Intelligence RAG (pgvector + lexical hybrid RRF, abstention, prompt-injection boundaries), explainable Workforce Risk Radar, read-only What-If Simulator, and 11-tool Role-Wise Workforce Copilot.",
+        "Verified across PostgreSQL 16 + pgvector (Alembic 0001-0008), 4 non-skipping concurrency tests, 43 pytest checks, 8 Playwright E2E specs, and Docker non-root CI."
       ],
       "stack": [
-        "Python"
+        "FastAPI",
+        "Next.js 14",
+        "TypeScript",
+        "PostgreSQL 16",
+        "pgvector",
+        "SQLAlchemy 2",
+        "Supabase Storage",
+        "Playwright",
+        "Docker"
       ],
       "language": "Python",
-      "topics": [],
+      "topics": [
+        "fastapi",
+        "nextjs",
+        "postgresql",
+        "pgvector",
+        "workforce-operations",
+        "flagship"
+      ],
       "stars": 0,
       "repoUrl": "https://github.com/THAKURSAHAB9910/Staffline",
       "liveUrl": "https://frontend-4okc.vercel.app",
