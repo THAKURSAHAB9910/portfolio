@@ -1,6 +1,6 @@
 {
   "githubUsername": "THAKURSAHAB9910",
-  "generatedAt": "2026-12-20T17:40:52Z",
+  "generatedAt": "2026-12-20T20:50:34Z",
   "profile": {
     "firstName": "VISHESH",
     "lastName": "TOMAR",
@@ -203,35 +203,91 @@
       7
     ],
     [
-      "scikit-learn",
-      2
-    ],
-    [
       "prometheus",
       2
     ],
     [
-      "chromadb",
-      1
+      "postgresql",
+      2
+    ],
+    [
+      "scikit-learn",
+      2
+    ],
+    [
+      "nextjs",
+      2
     ],
     [
       "fastapi",
+      2
+    ],
+    [
+      "api-gateway",
       1
     ],
     [
-      "rag",
+      "circuit-breaker",
       1
     ],
     [
-      "react",
+      "rate-limiter",
       1
     ],
     [
-      "vapi",
+      "redis",
       1
     ],
     [
-      "voice-ai",
+      "analytics",
+      1
+    ],
+    [
+      "double-entry-ledger",
+      1
+    ],
+    [
+      "fintech",
+      1
+    ],
+    [
+      "pytest",
+      1
+    ],
+    [
+      "c++",
+      1
+    ],
+    [
+      "cpp20",
+      1
+    ],
+    [
+      "distributed-systems",
+      1
+    ],
+    [
+      "java21",
+      1
+    ],
+    [
+      "spring-boot",
+      1
+    ],
+    [
+      "sqlite",
+      1
+    ],
+    [
+      "anomaly-detection",
+      1
+    ],
+    [
+      "machine-learning",
+      1
+    ],
+    [
+      "shap",
       1
     ],
     [
@@ -263,83 +319,7 @@
       1
     ],
     [
-      "nextjs",
-      1
-    ],
-    [
       "sse",
-      1
-    ],
-    [
-      "anomaly-detection",
-      1
-    ],
-    [
-      "machine-learning",
-      1
-    ],
-    [
-      "shap",
-      1
-    ],
-    [
-      "c++",
-      1
-    ],
-    [
-      "cpp20",
-      1
-    ],
-    [
-      "distributed-systems",
-      1
-    ],
-    [
-      "java21",
-      1
-    ],
-    [
-      "spring-boot",
-      1
-    ],
-    [
-      "sqlite",
-      1
-    ],
-    [
-      "api-gateway",
-      1
-    ],
-    [
-      "circuit-breaker",
-      1
-    ],
-    [
-      "rate-limiter",
-      1
-    ],
-    [
-      "redis",
-      1
-    ],
-    [
-      "analytics",
-      1
-    ],
-    [
-      "double-entry-ledger",
-      1
-    ],
-    [
-      "fintech",
-      1
-    ],
-    [
-      "postgresql",
-      1
-    ],
-    [
-      "pytest",
       1
     ],
     [
@@ -360,6 +340,42 @@
     ],
     [
       "security-testing",
+      1
+    ],
+    [
+      "chromadb",
+      1
+    ],
+    [
+      "rag",
+      1
+    ],
+    [
+      "react",
+      1
+    ],
+    [
+      "vapi",
+      1
+    ],
+    [
+      "voice-ai",
+      1
+    ],
+    [
+      "flagship",
+      1
+    ],
+    [
+      "pgvector",
+      1
+    ],
+    [
+      "portfolio",
+      1
+    ],
+    [
+      "workforce-operations",
       1
     ]
   ],
@@ -394,13 +410,14 @@
       "language": "Python",
       "topics": [
         "fastapi",
+        "flagship",
         "nextjs",
-        "postgresql",
         "pgvector",
-        "workforce-operations",
-        "flagship"
+        "portfolio",
+        "postgresql",
+        "workforce-operations"
       ],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/THAKURSAHAB9910/Staffline",
       "liveUrl": "https://frontend-4okc.vercel.app",
       "updatedAt": "2026-12-20",
@@ -424,10 +441,10 @@
       ],
       "language": "TypeScript",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/THAKURSAHAB9910/zepto-flowguard",
       "liveUrl": "https://zepto-flowguard.vercel.app",
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": true
     },
     {
@@ -463,10 +480,10 @@
         "spring-boot",
         "sqlite"
       ],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/THAKURSAHAB9910/RelayForge",
       "liveUrl": "https://thakursahab9910.github.io/RelayForge/",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     },
     {
@@ -502,10 +519,10 @@
         "rate-limiter",
         "redis"
       ],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/THAKURSAHAB9910/TrafficGuard",
       "liveUrl": "https://trafficguard-vishesh9910.vercel.app",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     },
     {
@@ -543,10 +560,10 @@
         "vapi",
         "voice-ai"
       ],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/THAKURSAHAB9910/voxlead-ai",
       "liveUrl": "https://voxlead-ai-peach.vercel.app",
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     },
     {
@@ -581,10 +598,10 @@
         "sse",
         "typescript"
       ],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/THAKURSAHAB9910/Boardroom.ai",
       "liveUrl": "",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     },
     {
@@ -613,10 +630,10 @@
       ],
       "language": "Python",
       "topics": [],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/THAKURSAHAB9910/FactoryPulse",
       "liveUrl": "https://factorypulse.vercel.app",
-      "updatedAt": "2026-09-17",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     },
     {
@@ -651,10 +668,10 @@
         "scikit-learn",
         "shap"
       ],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/THAKURSAHAB9910/NEARMISS",
       "liveUrl": "https://thakursahab9910.github.io/NEARMISS/",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     },
     {
@@ -690,10 +707,10 @@
         "security-testing",
         "typescript"
       ],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/THAKURSAHAB9910/fortress-qa-platform",
       "liveUrl": "https://fortress-qa-platform.vercel.app",
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     },
     {
@@ -729,10 +746,10 @@
         "pytest",
         "python"
       ],
-      "stars": 0,
+      "stars": 1,
       "repoUrl": "https://github.com/THAKURSAHAB9910/GIGLEDGER",
       "liveUrl": "https://thakursahab9910.github.io/GIGLEDGER/",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-20",
       "isLiveSynced": false
     }
   ],
