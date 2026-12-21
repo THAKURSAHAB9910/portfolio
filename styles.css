@@ -396,6 +396,20 @@ body { margin: 0; background: var(--bg-cream); color: var(--ink); overflow-x: hi
 a.cred-link-card, a.ach-link-card { display: block; text-decoration: none; color: var(--ink); cursor: pointer; }
 a.ach-link-card { display: flex; }
 a.cred-link-card:hover, a.ach-link-card:hover { background: var(--lime); transform: translateX(5px); box-shadow: 4px 4px 0 var(--ink); }
+.cred-actions { display: inline-flex; gap: 6px; margin-left: auto; align-items: center; }
+.cred-action-link { text-decoration: none; color: var(--ink); font-size: 0.65rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--ink); background: var(--lime); transition: background 0.15s; white-space: nowrap; }
+.cred-action-link:hover { background: var(--ink); color: var(--bg-cream); }
+.cred-pdf-link { background: var(--bg-paper); }
+
+/* Badges Section */
+.badges-section { background: var(--bg-sand); border-bottom: 1px solid var(--ink); }
+.badges-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 18px; }
+.badge-card { display: flex; flex-direction: column; gap: 6px; background: var(--bg-cream); border: 1.5px solid var(--ink); border-radius: 12px; padding: 16px; text-decoration: none; color: var(--ink); transition: transform 0.18s, background 0.18s, box-shadow 0.18s; }
+.badge-card:hover { background: var(--mint); transform: translateY(-4px); box-shadow: 4px 4px 0 var(--ink); }
+.badge-chip { padding: 2px 8px; border-radius: 999px; background: var(--gold); border: 1px solid var(--ink); font-size: 0.65rem; font-weight: 700; }
+.badge-card h4 { margin: 2px 0 0; font-family: var(--font-condensed); font-size: 1.25rem; font-weight: 800; line-height: 1.1; }
+.badge-issuer { font-size: 0.68rem; font-weight: 700; color: var(--muted); }
+.badge-card p { margin: 0; font-size: 0.73rem; line-height: 1.45; color: #3d3e34; }
 .cred-verify-tag { font-size: 0.65rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--ink); background: var(--bg-paper); margin-left: auto; }
 .cred-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 0.68rem; font-weight: 700; margin-bottom: 6px; }
 .cred-pill { padding: 2px 8px; border-radius: 999px; background: var(--mint); border: 1px solid var(--ink); }

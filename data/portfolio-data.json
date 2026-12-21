@@ -33,8 +33,8 @@
     "eventsProcessed": "500K+",
     "ciTests": "65/65",
     "publicRepos": 20,
-    "liveApps": 9,
-    "curatedCount": 10
+    "liveApps": 10,
+    "curatedCount": 12
   },
   "skillBands": [
     {
@@ -108,7 +108,49 @@
   ],
   "credentials": [
     {
-      "title": "Deloitte \u2014 Technology & Analytics Simulation",
+      "title": "Oracle Certified Foundations Associate \u2014 Agentic AI",
+      "issuer": "Oracle University \u00b7 ID: 103594434AAI26OFA",
+      "date": "Dec 2026",
+      "type": "Certification",
+      "url": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=18bfccba1ecdc02d8d8b5fd823100b305d78c20862d569bc87ac183b348a70fe",
+      "pdfUrl": "assets/certificates/Oracle_Agentic_AI_Foundations_Associate.pdf",
+      "detail": "Oracle Certified Agentic AI Foundations Associate (valid through Dec 20, 2028) covering autonomous AI agent design, orchestration, and enterprise grounding."
+    },
+    {
+      "title": "Oracle Cloud Infrastructure Certified AI Foundations Associate",
+      "issuer": "Oracle University \u00b7 ID: 103594434OCI26AICFA",
+      "date": "Dec 2026",
+      "type": "Certification",
+      "url": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=da5d3f797651c36e7378762fc00184a8234a634508d6e1f821375cde62c3c22e",
+      "pdfUrl": "assets/certificates/Oracle_OCI_AI_Foundations_Associate.pdf",
+      "detail": "Oracle OCI AI Foundations Associate (valid through Dec 20, 2028) covering ML/DL concepts, GenAI services, LLMs, and OCI AI architecture."
+    },
+    {
+      "title": "SQL (Intermediate) \u2014 Skill Certification",
+      "issuer": "HackerRank \u00b7 ID: 9D14701B27C9",
+      "date": "Dec 2026",
+      "type": "Skill Test",
+      "url": "https://www.hackerrank.com/certificates/9d14701b27c9",
+      "detail": "Verified intermediate SQL competency across complex multi-table joins, unions, aggregations, and nested sub-queries."
+    },
+    {
+      "title": "Python (Basic) \u2014 Skill Certification",
+      "issuer": "HackerRank \u00b7 ID: E85925A83BF5",
+      "date": "Dec 2026",
+      "type": "Skill Test",
+      "url": "https://www.hackerrank.com/certificates/e85925a83bf5",
+      "detail": "Verified Python proficiency covering scalar types, control flow, collections, modularity, and object-oriented programming."
+    },
+    {
+      "title": "The MCP Course: Unit 1 \u2014 Fundamentals of MCP",
+      "issuer": "Hugging Face",
+      "date": "Dec 2026",
+      "type": "Certificate",
+      "url": "assets/certificates/HuggingFace_MCP_Unit1.webp",
+      "detail": "Model Context Protocol (MCP) architecture, typed tool contracts, host-client-server communication, and safe agent tool integrations."
+    },
+    {
+      "title": "Deloitte \u2014 Data Analytics & Forensic Simulation",
       "issuer": "Forage",
       "date": "Dec 2026",
       "type": "Simulation",
@@ -124,14 +166,6 @@
       "detail": "Apache Kafka event streaming, H2 relational persistence & Spring REST API controllers."
     },
     {
-      "title": "Summer Training \u2014 Data Structures & Algorithms",
-      "issuer": "CipherSchools",
-      "date": "Jun\u2013Jul 2025",
-      "type": "Training",
-      "url": "https://www.cipherschools.com/certificate/preview?id=6883accbca64e035786b1eeb",
-      "detail": "Solved 300+ algorithmic problems on LeetCode focusing on optimal time/space complexity & concurrency."
-    },
-    {
       "title": "Computational Theory: Language Principle & Finite Automata",
       "issuer": "Infosys Springboard",
       "date": "Dec 2025",
@@ -140,7 +174,15 @@
       "detail": "Formal automata, grammars, Turing computability & language theory."
     },
     {
-      "title": "Build Generative AI Apps & Solutions",
+      "title": "Summer Training \u2014 Data Structures & Algorithms",
+      "issuer": "CipherSchools",
+      "date": "Jun\u2013Jul 2025",
+      "type": "Training",
+      "url": "https://www.cipherschools.com/certificate/preview?id=6883accbca64e035786b1eeb",
+      "detail": "Solved 300+ algorithmic problems on LeetCode focusing on optimal time/space complexity & concurrency."
+    },
+    {
+      "title": "Build Generative AI Apps & Solutions with No-Code Tools",
       "issuer": "Udemy",
       "date": "Sep 2025",
       "type": "Certificate",
@@ -157,6 +199,13 @@
     }
   ],
   "achievements": [
+    {
+      "badge": "PAPER",
+      "title": "Research Paper: Consumer Healthcare Lab & Medicine Explainer",
+      "date": "In Preparation \u00b7 Capstone",
+      "url": "",
+      "detail": "Authoring Consumer Healthcare Literacy: Lab-Test Authentication & Layman Medication Purpose Explainability \u2014 verification checks plus grounded consumer drug-purpose clarity."
+    },
     {
       "badge": "TOP 3",
       "title": "MEETMUX Hackathon Winner",
@@ -388,13 +437,13 @@
       "featured": true,
       "curated": true,
       "image": "assets/projects/Staffline.png",
-      "metric": "43 Pytest + 8 E2E \u00b7 18 Routes",
+      "metric": "45 Pytest + 8 E2E \u00b7 18 Routes",
       "accent": "lime",
       "description": "Healthcare workforce credential verification and operations management platform.",
       "highlights": [
-        "End-to-end RBAC workforce platform (STAFF, MANAGER, ADMIN) with server-enforced credential lifecycle state machine, department isolation, private Supabase Storage, and append-only audit logs.",
-        "Policy Intelligence RAG (pgvector + lexical hybrid RRF, abstention, prompt-injection boundaries), explainable Workforce Risk Radar, read-only What-If Simulator, and 11-tool Role-Wise Workforce Copilot.",
-        "Verified across PostgreSQL 16 + pgvector (Alembic 0001-0008), 4 non-skipping concurrency tests, 43 pytest checks, 8 Playwright E2E specs, and Docker non-root CI."
+        "End-to-end RBAC workforce platform (STAFF, MANAGER, ADMIN) with server-enforced credential lifecycle, department isolation, private Supabase Storage, and append-only audit logs.",
+        "Hybrid Policy RAG (pgvector + lexical RRF, citations, abstention, prompt-injection boundaries), Workforce Risk Radar, What-If Simulator, 11-tool Role-Wise Copilot, and 5,000-row CSV/TSV/XLSX/JSON batch ingestion.",
+        "Verified across PostgreSQL 16 + pgvector (Alembic 0001-0008), 4 non-skipping concurrency tests, 45 pytest checks, 8 Playwright E2E specs, and Docker non-root CI."
       ],
       "stack": [
         "FastAPI",
@@ -421,6 +470,46 @@
       "repoUrl": "https://github.com/THAKURSAHAB9910/Staffline",
       "liveUrl": "https://frontend-4okc.vercel.app",
       "updatedAt": "2026-12-20",
+      "isLiveSynced": true
+    },
+    {
+      "id": "TalentPrism-AI",
+      "title": "TALENTPRISM AI",
+      "repoName": "TalentPrism-AI",
+      "category": "AI & AGENTS",
+      "featured": true,
+      "curated": true,
+      "image": "",
+      "metric": "all-MiniLM-L6-v2 \u00b7 Talent Lens",
+      "accent": "mint",
+      "description": "Evidence-calibrated AI candidate evaluation & transparent ranking platform built with FastAPI, React, pypdf, spaCy & Sentence-Transformers.",
+      "highlights": [
+        "Parses multi-page candidate PDFs (pypdf, spaCy NER) and ranks 30 synthetic profiles via Sentence-Transformers (all-MiniLM-L6-v2) cosine embeddings.",
+        "Responsible-by-design Talent Lens rank-suppression alerts, 'Why Not Higher?' provenance, What-If skill simulator, and immutable ranking audit logs.",
+        "Deployed live on Vercel (FastAPI serverless + React/Vite) and verified via automated API checks (test_endpoints.py)."
+      ],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Sentence-Transformers",
+        "spaCy",
+        "pypdf",
+        "React 19",
+        "TypeScript",
+        "Docker"
+      ],
+      "language": "Python",
+      "topics": [
+        "ai",
+        "embeddings",
+        "fastapi",
+        "rag",
+        "portfolio"
+      ],
+      "stars": 1,
+      "repoUrl": "https://github.com/THAKURSAHAB9910/TalentPrism-AI",
+      "liveUrl": "https://talentprism-ai.vercel.app",
+      "updatedAt": "2026-12-21",
       "isLiveSynced": true
     },
     {
@@ -751,9 +840,58 @@
       "liveUrl": "https://thakursahab9910.github.io/GIGLEDGER/",
       "updatedAt": "2026-12-20",
       "isLiveSynced": false
+    },
+    {
+      "id": "MediTrace",
+      "title": "MEDITRACE",
+      "repoName": "MediTrace",
+      "category": "AI & AGENTS",
+      "featured": true,
+      "curated": true,
+      "image": "",
+      "metric": "Ongoing Capstone \u00b7 Healthcare AI",
+      "accent": "gold",
+      "description": "Ongoing capstone healthcare platform focused on lab-test report authentication and consumer-friendly layman explanation of medication purpose.",
+      "highlights": [
+        "Designing document authenticity checks for diagnostic laboratory reports alongside consumer-accessible medicine purpose summaries.",
+        "Enforcing responsible-by-design non-diagnostic safety guardrails, anonymized test fixtures, and verifiable source grounding (Ongoing Capstone)."
+      ],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Document AI",
+        "LLMs",
+        "SQL",
+        "Responsible AI"
+      ],
+      "language": "Python",
+      "topics": [
+        "capstone",
+        "ongoing",
+        "healthcare-ai",
+        "document-verification"
+      ],
+      "stars": 0,
+      "repoUrl": "",
+      "liveUrl": "",
+      "statusLabel": "ONGOING CAPSTONE",
+      "updatedAt": "2026-12-21",
+      "isLiveSynced": false
     }
   ],
   "resumes": [
+    {
+      "label": "TRYFACTA AI INTERN RESUME",
+      "sub": "AI for Hiring \u00b7 RAG \u00b7 Embeddings \u00b7 MLOps \u00b7 PDF",
+      "file": "assets/Vishesh_Tomar_Tryfacta_AI_Resume.pdf",
+      "filename": "Vishesh_Tomar_Tryfacta_AI_Resume.pdf"
+    },
+    {
+      "label": "CLUB CODE TECH RESUME",
+      "sub": "SaaS/Zoho \u00b7 AI Automation \u00b7 Full-Stack \u00b7 PDF",
+      "file": "assets/Vishesh_Tomar_ClubCode_AI_FullStack_Resume.pdf",
+      "filename": "Vishesh_Tomar_ClubCode_AI_FullStack_Resume.pdf"
+    },
     {
       "label": "GENERAL RESUME",
       "sub": "Systems, Software & Architecture \u00b7 PDF",
@@ -765,6 +903,64 @@
       "sub": "Data Science, AI/ML & Agentic AI \u00b7 PDF",
       "file": "assets/Vishesh_Tomar_AI_ML_DataScience_Resume.pdf",
       "filename": "Vishesh_Tomar_AI_ML_DataScience_Resume.pdf"
+    }
+  ],
+  "badges": [
+    {
+      "badge": "CREDLY",
+      "title": "Building AI Agents with MongoDB",
+      "issuer": "MongoDB \u00b7 Verified on Credly",
+      "date": "Aug 7, 2026",
+      "url": "https://www.credly.com/badges/c3af8714-4d1b-4a2b-9f62-dd43682adc17",
+      "detail": "Agent memory, tool orchestration, and state persistence backed by MongoDB Atlas."
+    },
+    {
+      "badge": "CREDLY",
+      "title": "Building AI-Powered Search with MongoDB Vector Search",
+      "issuer": "MongoDB \u00b7 Verified on Credly",
+      "date": "Aug 7, 2026",
+      "url": "https://www.credly.com/badges/6e0a0422-c6dd-44aa-a13d-076622a43a32",
+      "detail": "Dense embedding indexing, semantic ANN queries, and hybrid vector filtering."
+    },
+    {
+      "badge": "CREDLY",
+      "title": "Building RAG Apps Using MongoDB",
+      "issuer": "MongoDB \u00b7 Verified on Credly",
+      "date": "Aug 7, 2026",
+      "url": "https://www.credly.com/badges/cdee0cdf-a90b-461f-a92a-fc9e9d58bdb9",
+      "detail": "Retrieval-augmented generation workflows grounding LLM outputs on retrieved context."
+    },
+    {
+      "badge": "CREDLY",
+      "title": "AI and Innovation: Resilient AI Strategy",
+      "issuer": "MongoDB \u00b7 Verified on Credly",
+      "date": "Aug 7, 2026",
+      "url": "https://www.credly.com/badges/df0948fd-60c3-4a2d-8730-54642481578f",
+      "detail": "Operational architecture and governance for scalable AI-driven applications."
+    },
+    {
+      "badge": "CREDLY",
+      "title": "MongoDB Basics for Students",
+      "issuer": "MongoDB \u00b7 Verified on Credly",
+      "date": "Aug 7, 2026",
+      "url": "https://www.credly.com/badges/9fa176cf-e0db-49ff-bfab-6f91ded0da00",
+      "detail": "Document modeling, CRUD operations, aggregation pipelines, and indexing."
+    },
+    {
+      "badge": "ORACLE",
+      "title": "Agentic AI Certified Foundations Associate",
+      "issuer": "Oracle University \u00b7 Digital Badge",
+      "date": "Dec 20, 2026",
+      "url": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=18bfccba1ecdc02d8d8b5fd823100b305d78c20862d569bc87ac183b348a70fe",
+      "detail": "Verified Oracle CertView digital credential (103594434AAI26OFA)."
+    },
+    {
+      "badge": "ORACLE",
+      "title": "OCI Certified AI Foundations Associate",
+      "issuer": "Oracle University \u00b7 Digital Badge",
+      "date": "Dec 20, 2026",
+      "url": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=da5d3f797651c36e7378762fc00184a8234a634508d6e1f821375cde62c3c22e",
+      "detail": "Verified Oracle CertView digital credential (103594434OCI26AICFA)."
     }
   ]
 }

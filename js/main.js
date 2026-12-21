@@ -85,37 +85,58 @@ function renderAll(data) {
     `<span class="auto-tag">${esc(name.toUpperCase())}<em>×${count}</em></span>`
   ).join('');
 
-  // Credentials — Tapping any card opens the exact verification link from Vishesh's resumes
+  // Credentials — Tapping opens the verified certificate or Oracle ShareBadge + optional PDF
   document.getElementById('cred-list').innerHTML = (data.credentials || []).map((c) => {
     const href = c.url || data.profile.linkedinUrl || '#';
     return `
-      <a href="${esc(href)}" target="_blank" rel="noopener" class="cred-item cred-link-card">
+      <div class="cred-item">
         <div class="cred-top">
           <span class="cred-pill">${esc(c.type)}</span>
           <span>${esc(c.issuer)} · ${esc(c.date)}</span>
-          <span class="cred-verify-tag">VERIFY ↗</span>
+          <div class="cred-actions">
+            <a href="${esc(href)}" target="_blank" rel="noopener" class="cred-action-link">VERIFY ↗</a>
+            ${c.pdfUrl ? `<a href="./${esc(c.pdfUrl)}" target="_blank" rel="noopener" class="cred-action-link cred-pdf-link">PDF ↗</a>` : ''}
+          </div>
         </div>
         <h4>${esc(c.title)}</h4>
         <p>${esc(c.detail)}</p>
-      </a>
+      </div>
     `;
   }).join('');
 
-  // Achievements / Track Record — Tapping opens verified profile / OSS repo link
-  document.getElementById('ach-list').innerHTML = (data.achievements || []).map((a) => {
-    const href = a.url || data.profile.linkedinUrl || '#';
-    return `
-      <a href="${esc(href)}" target="_blank" rel="noopener" class="ach-item ach-link-card">
-        <div class="ach-badge">${esc(a.badge)}</div>
-        <div style="flex:1">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
-            <h4>${esc(a.title)}</h4>
-            <span class="cred-verify-tag">OPEN ↗</span>
-          </div>
-          <p>${esc(a.date)} — ${esc(a.detail)}</p>
+  // Digital Badges (Separate Section — Credly + Oracle Micro-Credentials)
+  const badgesEl = document.getElementById('badges-grid');
+  if (badgesEl) {
+    badgesEl.innerHTML = (data.badges || []).map((b) => `
+      <a href="${esc(b.url)}" target="_blank" rel="noopener" class="badge-card">
+        <div class="cred-top">
+          <span class="badge-chip">${esc(b.badge)}</span>
+          <span>${esc(b.date)}</span>
+          <span class="cred-verify-tag">OPEN BADGE ↗</span>
         </div>
+        <h4>${esc(b.title)}</h4>
+        <div class="badge-issuer">${esc(b.issuer)}</div>
+        <p>${esc(b.detail)}</p>
       </a>
+    `).join('');
+  }
+
+  // Achievements / Track Record — Renders clickable card when verified URL exists, static card otherwise
+  document.getElementById('ach-list').innerHTML = (data.achievements || []).map((a) => {
+    const inner = `
+      <div class="ach-badge">${esc(a.badge)}</div>
+      <div style="flex:1">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+          <h4>${esc(a.title)}</h4>
+          ${a.url ? '<span class="cred-verify-tag">OPEN ↗</span>' : '<span class="cred-verify-tag">IN PROGRESS</span>'}
+        </div>
+        <p>${esc(a.date)} — ${esc(a.detail)}</p>
+      </div>
     `;
+    if (a.url) {
+      return `<a href="${esc(a.url)}" target="_blank" rel="noopener" class="ach-item ach-link-card">${inner}</a>`;
+    }
+    return `<div class="ach-item">${inner}</div>`;
   }).join('');
 
   const edu = (data.profile.education && data.profile.education[0]) || {
@@ -202,7 +223,7 @@ function renderWork() {
         <div class="wc-foot">
           <span class="wc-stack-line">${esc((p.stack || []).slice(0, 3).join(' · '))}</span>
           <div class="wc-actions">
-            <a href="${esc(p.repoUrl)}" target="_blank" rel="noopener">CODE ↗</a>
+            ${p.repoUrl ? `<a href="${esc(p.repoUrl)}" target="_blank" rel="noopener">CODE ↗</a>` : `<span class="wc-live-tag">${esc(p.statusLabel || 'ONGOING')}</span>`}
             ${p.liveUrl ? `<a href="${esc(p.liveUrl)}" target="_blank" rel="noopener">LIVE ↗</a>` : ''}
           </div>
         </div>
@@ -261,7 +282,13 @@ function openProjectModal(projectId) {
   document.getElementById('m-desc').textContent = proj.description;
   document.getElementById('m-highlights').innerHTML = (proj.highlights || []).map((h) => `<li>${esc(h)}</li>`).join('');
   document.getElementById('m-stack').innerHTML = (proj.stack || []).map((s) => `<span class="stack-pill">${esc(s)}</span>`).join('');
-  document.getElementById('m-github').href = proj.repoUrl;
+  const ghBtn = document.getElementById('m-github');
+  if (proj.repoUrl) {
+    ghBtn.href = proj.repoUrl;
+    ghBtn.style.display = 'inline-flex';
+  } else {
+    ghBtn.style.display = 'none';
+  }
   const liveBtn = document.getElementById('m-live');
   if (proj.liveUrl) {
     liveBtn.href = proj.liveUrl;
@@ -408,7 +435,7 @@ function initInteractions() {
   document.querySelectorAll('.mobile-link').forEach((a) => a.addEventListener('click', () => mobileDrawer.classList.remove('open')));
 
   const progressBar = document.getElementById('scroll-progress-bar');
-  const sections = ['stack', 'impact', 'work', 'credentials', 'resumes', 'process']
+  const sections = ['stack', 'impact', 'work', 'credentials', 'badges', 'resumes', 'process']
     .map((id) => document.getElementById(id))
     .filter(Boolean);
 
