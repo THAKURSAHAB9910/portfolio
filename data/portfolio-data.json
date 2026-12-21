@@ -1,6 +1,6 @@
 {
   "githubUsername": "THAKURSAHAB9910",
-  "generatedAt": "2026-12-21T17:10:39Z",
+  "generatedAt": "2026-12-21T17:14:40Z",
   "profile": {
     "firstName": "VISHESH",
     "lastName": "TOMAR",
@@ -252,6 +252,18 @@
       7
     ],
     [
+      "fastapi",
+      3
+    ],
+    [
+      "portfolio",
+      2
+    ],
+    [
+      "rag",
+      2
+    ],
+    [
       "prometheus",
       2
     ],
@@ -268,8 +280,12 @@
       2
     ],
     [
-      "fastapi",
-      2
+      "ai",
+      1
+    ],
+    [
+      "embeddings",
+      1
     ],
     [
       "api-gateway",
@@ -396,10 +412,6 @@
       1
     ],
     [
-      "rag",
-      1
-    ],
-    [
       "react",
       1
     ],
@@ -417,10 +429,6 @@
     ],
     [
       "pgvector",
-      1
-    ],
-    [
-      "portfolio",
       1
     ],
     [
@@ -503,13 +511,13 @@
         "ai",
         "embeddings",
         "fastapi",
-        "rag",
-        "portfolio"
+        "portfolio",
+        "rag"
       ],
       "stars": 1,
       "repoUrl": "https://github.com/THAKURSAHAB9910/TalentPrism-AI",
       "liveUrl": "https://talentprism-ai.vercel.app",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "isLiveSynced": true
     },
     {
