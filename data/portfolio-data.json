@@ -28,7 +28,7 @@
     ]
   },
   "stats": {
-    "leetcode": "300+",
+    "leetcode": "200+",
     "throughput": "45K+",
     "eventsProcessed": "500K+",
     "ciTests": "65/65",
@@ -179,7 +179,7 @@
       "date": "Jun\u2013Jul 2025",
       "type": "Training",
       "url": "https://www.cipherschools.com/certificate/preview?id=6883accbca64e035786b1eeb",
-      "detail": "Solved 300+ algorithmic problems on LeetCode focusing on optimal time/space complexity & concurrency."
+      "detail": "Solved 200+ algorithmic problems on LeetCode focusing on optimal time/space complexity & concurrency."
     },
     {
       "title": "Build Generative AI Apps & Solutions with No-Code Tools",
@@ -221,11 +221,11 @@
       "detail": "Led technical club initiatives, coordinated engineering events, and mentored student builders."
     },
     {
-      "badge": "300+",
+      "badge": "200+",
       "title": "LeetCode Algorithmic Mastery",
       "date": "Ongoing",
       "url": "https://github.com/THAKURSAHAB9910",
-      "detail": "300+ DSA problems solved across graphs, dynamic programming, trees & systems concurrency."
+      "detail": "200+ DSA problems solved across graphs, dynamic programming, trees & systems concurrency."
     },
     {
       "badge": "OSS",
