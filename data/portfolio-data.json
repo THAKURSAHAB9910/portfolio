@@ -1,6 +1,6 @@
 {
   "githubUsername": "THAKURSAHAB9910",
-  "generatedAt": "2026-12-21T17:20:52Z",
+  "generatedAt": "2026-12-21T13:40:26Z",
   "profile": {
     "firstName": "VISHESH",
     "lastName": "TOMAR",
@@ -28,13 +28,13 @@
     ]
   },
   "stats": {
-    "leetcode": "200+",
+    "leetcode": "300+",
     "throughput": "45K+",
     "eventsProcessed": "500K+",
     "ciTests": "65/65",
     "publicRepos": 20,
     "liveApps": 10,
-    "curatedCount": 12
+    "curatedCount": 11
   },
   "skillBands": [
     {
@@ -150,7 +150,7 @@
       "detail": "Model Context Protocol (MCP) architecture, typed tool contracts, host-client-server communication, and safe agent tool integrations."
     },
     {
-      "title": "Deloitte \u2014 Data Analytics & Forensic Simulation",
+      "title": "Deloitte \u2014 Technology & Analytics Simulation",
       "issuer": "Forage",
       "date": "Dec 2026",
       "type": "Simulation",
@@ -166,6 +166,14 @@
       "detail": "Apache Kafka event streaming, H2 relational persistence & Spring REST API controllers."
     },
     {
+      "title": "Summer Training \u2014 Data Structures & Algorithms",
+      "issuer": "CipherSchools",
+      "date": "Jun\u2013Jul 2025",
+      "type": "Training",
+      "url": "https://www.cipherschools.com/certificate/preview?id=6883accbca64e035786b1eeb",
+      "detail": "Solved 300+ algorithmic problems on LeetCode focusing on optimal time/space complexity & concurrency."
+    },
+    {
       "title": "Computational Theory: Language Principle & Finite Automata",
       "issuer": "Infosys Springboard",
       "date": "Dec 2025",
@@ -174,15 +182,7 @@
       "detail": "Formal automata, grammars, Turing computability & language theory."
     },
     {
-      "title": "Summer Training \u2014 Data Structures & Algorithms",
-      "issuer": "CipherSchools",
-      "date": "Jun\u2013Jul 2025",
-      "type": "Training",
-      "url": "https://www.cipherschools.com/certificate/preview?id=6883accbca64e035786b1eeb",
-      "detail": "Solved 200+ algorithmic problems on LeetCode focusing on optimal time/space complexity & concurrency."
-    },
-    {
-      "title": "Build Generative AI Apps & Solutions with No-Code Tools",
+      "title": "Build Generative AI Apps & Solutions",
       "issuer": "Udemy",
       "date": "Sep 2025",
       "type": "Certificate",
@@ -200,13 +200,6 @@
   ],
   "achievements": [
     {
-      "badge": "PAPER",
-      "title": "Research Paper: Consumer Healthcare Lab & Medicine Explainer",
-      "date": "In Preparation \u00b7 Capstone",
-      "url": "",
-      "detail": "Authoring Consumer Healthcare Literacy: Lab-Test Authentication & Layman Medication Purpose Explainability \u2014 verification checks plus grounded consumer drug-purpose clarity."
-    },
-    {
       "badge": "TOP 3",
       "title": "MEETMUX Hackathon Winner",
       "date": "Sep 2026",
@@ -221,11 +214,11 @@
       "detail": "Led technical club initiatives, coordinated engineering events, and mentored student builders."
     },
     {
-      "badge": "200+",
+      "badge": "300+",
       "title": "LeetCode Algorithmic Mastery",
       "date": "Ongoing",
       "url": "https://github.com/THAKURSAHAB9910",
-      "detail": "200+ DSA problems solved across graphs, dynamic programming, trees & systems concurrency."
+      "detail": "300+ DSA problems solved across graphs, dynamic programming, trees & systems concurrency."
     },
     {
       "badge": "OSS",
@@ -252,18 +245,6 @@
       7
     ],
     [
-      "fastapi",
-      3
-    ],
-    [
-      "portfolio",
-      2
-    ],
-    [
-      "rag",
-      2
-    ],
-    [
       "prometheus",
       2
     ],
@@ -280,12 +261,8 @@
       2
     ],
     [
-      "ai",
-      1
-    ],
-    [
-      "embeddings",
-      1
+      "fastapi",
+      2
     ],
     [
       "api-gateway",
@@ -412,6 +389,10 @@
       1
     ],
     [
+      "rag",
+      1
+    ],
+    [
       "react",
       1
     ],
@@ -432,6 +413,10 @@
       1
     ],
     [
+      "portfolio",
+      1
+    ],
+    [
       "workforce-operations",
       1
     ]
@@ -445,13 +430,13 @@
       "featured": true,
       "curated": true,
       "image": "assets/projects/Staffline.png",
-      "metric": "45 Pytest + 8 E2E \u00b7 18 Routes",
+      "metric": "43 Pytest + 8 E2E \u00b7 18 Routes",
       "accent": "lime",
       "description": "Healthcare workforce credential verification and operations management platform.",
       "highlights": [
-        "End-to-end RBAC workforce platform (STAFF, MANAGER, ADMIN) with server-enforced credential lifecycle, department isolation, private Supabase Storage, and append-only audit logs.",
-        "Hybrid Policy RAG (pgvector + lexical RRF, citations, abstention, prompt-injection boundaries), Workforce Risk Radar, What-If Simulator, 11-tool Role-Wise Copilot, and 5,000-row CSV/TSV/XLSX/JSON batch ingestion.",
-        "Verified across PostgreSQL 16 + pgvector (Alembic 0001-0008), 4 non-skipping concurrency tests, 45 pytest checks, 8 Playwright E2E specs, and Docker non-root CI."
+        "End-to-end RBAC workforce platform (STAFF, MANAGER, ADMIN) with server-enforced credential lifecycle state machine, department isolation, private Supabase Storage, and append-only audit logs.",
+        "Policy Intelligence RAG (pgvector + lexical hybrid RRF, abstention, prompt-injection boundaries), explainable Workforce Risk Radar, read-only What-If Simulator, and 11-tool Role-Wise Workforce Copilot.",
+        "Verified across PostgreSQL 16 + pgvector (Alembic 0001-0008), 4 non-skipping concurrency tests, 43 pytest checks, 8 Playwright E2E specs, and Docker non-root CI."
       ],
       "stack": [
         "FastAPI",
@@ -492,9 +477,9 @@
       "accent": "mint",
       "description": "Semantic candidate evaluation & evidence-calibrated skill intelligence platform with RAG, pgvector & Next.js",
       "highlights": [
-        "Parses multi-page candidate PDFs (pypdf, spaCy NER) and ranks 30 synthetic profiles via Sentence-Transformers (all-MiniLM-L6-v2) cosine embeddings.",
-        "Responsible-by-design Talent Lens rank-suppression alerts, 'Why Not Higher?' provenance, What-If skill simulator, and immutable ranking audit logs.",
-        "Deployed live on Vercel (FastAPI serverless + React/Vite) and verified via automated API checks (test_endpoints.py)."
+        "Multi-page candidate PDF evidence extraction (pypdf, spaCy NER) and semantic cosine similarity ranking via Sentence-Transformers (all-MiniLM-L6-v2) across 30 synthetic candidates.",
+        "Responsible-by-design Talent Lens rank-suppression alerts, 'Why Not Higher?' provenance explanations, What-If skill scenario simulator, and immutable ranking audit trail.",
+        "Live React/Vite + FastAPI serverless deployment on Vercel verified with test_endpoints.py."
       ],
       "stack": [
         "Python",
@@ -511,8 +496,8 @@
         "ai",
         "embeddings",
         "fastapi",
-        "portfolio",
-        "rag"
+        "rag",
+        "portfolio"
       ],
       "stars": 1,
       "repoUrl": "https://github.com/THAKURSAHAB9910/TalentPrism-AI",
@@ -847,43 +832,6 @@
       "repoUrl": "https://github.com/THAKURSAHAB9910/GIGLEDGER",
       "liveUrl": "https://thakursahab9910.github.io/GIGLEDGER/",
       "updatedAt": "2026-12-20",
-      "isLiveSynced": false
-    },
-    {
-      "id": "MediTrace",
-      "title": "MEDITRACE",
-      "repoName": "MediTrace",
-      "category": "AI & AGENTS",
-      "featured": true,
-      "curated": true,
-      "image": "",
-      "metric": "Ongoing Capstone \u00b7 Healthcare AI",
-      "accent": "gold",
-      "description": "Ongoing capstone healthcare platform focused on lab-test report authentication and consumer-friendly layman explanation of medication purpose.",
-      "highlights": [
-        "Designing document authenticity checks for diagnostic laboratory reports alongside consumer-accessible medicine purpose summaries.",
-        "Enforcing responsible-by-design non-diagnostic safety guardrails, anonymized test fixtures, and verifiable source grounding (Ongoing Capstone)."
-      ],
-      "stack": [
-        "Python",
-        "FastAPI",
-        "Document AI",
-        "LLMs",
-        "SQL",
-        "Responsible AI"
-      ],
-      "language": "Python",
-      "topics": [
-        "capstone",
-        "ongoing",
-        "healthcare-ai",
-        "document-verification"
-      ],
-      "stars": 0,
-      "repoUrl": "",
-      "liveUrl": "",
-      "statusLabel": "ONGOING CAPSTONE",
-      "updatedAt": "2026-12-21",
       "isLiveSynced": false
     }
   ],
