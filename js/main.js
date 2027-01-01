@@ -1,4 +1,4 @@
-import { loadDynamicPortfolio } from './github-sync.js';
+import { loadDynamicPortfolio } from './github-sync.js?v=20270101';
 
 let portfolioData = null;
 let activeCategory = 'ALL';
@@ -238,21 +238,8 @@ function renderWork() {
   document.getElementById('work-count-label').textContent =
     `SHOWING ${list.length} OF ${portfolioData.projects.length} CURATED FLAGSHIP SYSTEMS`;
 
-  document.getElementById('flagship-thumb-grid').innerHTML = list.map((p) => `
-    <article class="flagship-mini-card" data-project-id="${esc(p.id)}">
-      ${renderVisualMedia(p, 'fmc-thumb')}
-      <div class="fmc-body">
-        <div>
-          <div class="fmc-cat">${esc(p.category.toUpperCase())} · ${esc(p.language)}</div>
-          <h4 class="fmc-title">${esc(p.title)}</h4>
-        </div>
-        <div class="fmc-foot">
-          <span>${esc(p.metric)}</span>
-          <span>INSPECT →</span>
-        </div>
-      </div>
-    </article>
-  `).join('');
+  const thumbGrid = document.getElementById('flagship-thumb-grid');
+  if (thumbGrid) thumbGrid.innerHTML = '';
 
   document.querySelectorAll('[data-project-id]').forEach((card) => {
     card.addEventListener('click', (e) => {

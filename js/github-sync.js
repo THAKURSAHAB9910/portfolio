@@ -21,7 +21,7 @@ export async function loadDynamicPortfolio(onLiveUpdate) {
   const resp = await fetch('./data/portfolio-data.json', { cache: 'no-store' });
   const baseData = await resp.json();
   const username = baseData.githubUsername;
-  const cacheKey = `gh_curated_sync_v5_${username}`;
+  const cacheKey = `gh_curated_sync_v6_${username}`;
 
   syncWithGitHub(username, baseData, cacheKey, false).then((updated) => {
     if (updated && typeof onLiveUpdate === 'function') {
@@ -57,7 +57,7 @@ async function syncWithGitHub(username, baseData, cacheKey, bypassCache) {
       localStorage.setItem(cacheKey, JSON.stringify({ ts: Date.now(), repos: liveRepos }));
     }
 
-    const baseById = new Map(baseData.projects.map((p, i) => [p.id, { ...p, _order: i }]));
+    const baseById = new Map(baseData.projects.map((p, i) => [p.id.toLowerCase(), { ...p, _order: i }]));
     const autoSkills = new Map();
     const merged = [];
     let newDetectedCount = 0;
@@ -78,7 +78,7 @@ async function syncWithGitHub(username, baseData, cacheKey, bypassCache) {
         }
       }
 
-      const existing = baseById.get(r.name);
+      const existing = baseById.get(r.name.toLowerCase());
       const createdDate = (r.created_at || '').slice(0, 10);
       const hasOptInTopic = topics.some((t) => ['portfolio', 'featured', 'flagship'].includes(String(t).toLowerCase()));
       const isFutureNewProject = createdDate >= BASELINE_CUTOFF_DATE;
@@ -122,10 +122,19 @@ async function syncWithGitHub(username, baseData, cacheKey, bypassCache) {
     const newlyBuilt = merged.filter((p) => p.isLiveSynced).sort((a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || ''));
 
     for (const p of baseData.projects) {
-      if (!curated.some((c) => c.id === p.id)) curated.push(p);
+      const pid = p.id.toLowerCase();
+      if (!newlyBuilt.some((c) => c.id.toLowerCase() === pid) && !curated.some((c) => c.id.toLowerCase() === pid)) {
+        curated.push(p);
+      }
     }
 
-    const finalProjects = [...newlyBuilt, ...curated];
+    const seenIds = new Set();
+    const finalProjects = [...newlyBuilt, ...curated].filter((p) => {
+      const k = p.id.toLowerCase();
+      if (seenIds.has(k)) return false;
+      seenIds.add(k);
+      return true;
+    });
 
     return {
       ...baseData,
